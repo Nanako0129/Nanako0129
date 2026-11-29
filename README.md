@@ -44,9 +44,9 @@ enough to open a new repo.
 | **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 3984 | `v0.13.0` | — | 4d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 718 | `v1.7.1` | — | 5d ago |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 557 | `v0.21.0` | — | 3d ago |
-| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 525 | `v2.12.0` | 11.3k | today |
+| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 525 | `v2.12.0` | 11.4k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 87 | `—` | — | 5d ago |
-| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | macOS Zhuyin input method that gets the homophone right | ★ 58 | `v0.9.1` | 384 | today |
+| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | macOS Zhuyin input method that gets the homophone right | ★ 58 | `v0.9.1` | 385 | today |
 | **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 45 | `v1.4.1` | 706 | today |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 111 | 2mo ago |
 | **[lorenzini](https://github.com/Nanako0129/lorenzini)** | PR-reviewer gates that decide whether a verdict means pass | ★ 17 | `v0.2.5` | — | 17d ago |
@@ -92,11 +92,11 @@ last 7 days · 15.3B tokens · 57,143 messages
 
 <!-- NOW:START -->
 ```console
-2026-11-28  BopoMola            fix(site): hide mobile .trap-try-link at <=768px and remov
-2026-11-28  BopoMola            feat(site): move interactive typing workbench and feature 
-2026-11-28  homebrew-tap        chore(cask): migrate shanjie cask to bopomola with cask_re
-2026-11-28  BopoMola            fix(site): resolve mobile button overflow, sponsor-box tit
-2026-11-28  BopoMola            fix(site): sync scripts/paper-zh.template.html with og.png
+2026-11-29  BopoMola            fix(site): sync try-page lab default strings in home.js an
+2026-11-29  syrtis              fix(landing): qualify non-exhaustive quota provider list a
+2026-11-29  BopoMola            docs(site): refactor BopoMola homepage and try page copy w
+2026-11-29  syrtis              docs(landing): rewrite Syrtis landing and naming essay cop
+2026-11-29  BopoMola            feat(site): add complete web icon set from macOS AppIcon.i
 ```
 <!-- NOW:END -->
 
