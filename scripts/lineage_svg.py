@@ -37,7 +37,7 @@ NODES = {
     "sp":   ("SpotifyPlaylist", "playlists in Audio", 1, 11.5, ""),
     "le":   ("Learning", "catch-up notes", 2, 9.5, ""),
     "cu":   ("computer-use-fast", "macOS GUI in 1-2 turns", 0, 11, ""),
-    "sj":   ("shanjie", "Zhuyin IME · WIP", 0, 12, ""),
+    "sj":   ("BopoMola", "Zhuyin IME", 0, 12, ""),
 
     "ss":   ("StoryScope", "Russell et al. · arXiv", 2, 7.5, "ext"),
     "se":   ("sepia", "de-AI writing", 3, 7.5, "flag"),

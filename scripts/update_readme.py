@@ -163,9 +163,9 @@ FEATURED = [
         "main session plans; role agents execute; verification guards quality.",
     ),
     (
-        "shanjie",
-        "macOS Zhuyin input method that gets the homophone right (WIP)",
-        "善解：以選對同音字為第一優先的開源 macOS 注音輸入法（開發中）",
+        "BopoMola",
+        "macOS Zhuyin input method that gets the homophone right",
+        "善解輸入法（BopoMola）：以選對同音字為第一優先的開源 macOS 注音輸入法",
     ),
 ]
 BAR_WIDTH = 22
@@ -266,7 +266,7 @@ def render_projects():
             )
         releases = gh(f"repos/{USER}/{name}/releases?per_page=100", paginate=True) or []
         dl = installer_downloads(releases)
-        # A repo may also publish data releases (shanjie's model-v5, classes-v3); the
+        # A repo may also publish data releases (BopoMola's model-v5, classes-v3); the
         # newest of those is not the app's version, so prefer the newest v-tag.
         tags = [r["tag_name"] for r in releases]
         tag = next((t for t in tags if re.match(r"v\d", t)), tags[0] if tags else "—")
