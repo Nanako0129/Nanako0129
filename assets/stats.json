@@ -16,7 +16,7 @@
    "stars": 87
   },
   "Syrtis": {
-   "downloads": 11479,
+   "downloads": 11491,
    "latest": "v2.12.0",
    "stars": 525
   },
@@ -38,7 +38,7 @@
   "coralline": {
    "downloads": 0,
    "latest": "v0.21.0",
-   "stars": 557
+   "stars": 555
   },
   "limpet": {
    "downloads": 26,
@@ -97,6 +97,6 @@
   }
  },
  "repos": 41,
- "stars": 6106,
+ "stars": 6104,
  "updated": "2026-11-30"
 }
