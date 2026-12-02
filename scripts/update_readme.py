@@ -164,7 +164,7 @@ FEATURED = [
     ),
     (
         "BopoMola",
-        "macOS Zhuyin input method that gets the homophone right",
+        "善解輸入法 · macOS Zhuyin input method that gets the homophone right",
         "善解輸入法（BopoMola）：以選對同音字為第一優先的開源 macOS 注音輸入法",
     ),
 ]
