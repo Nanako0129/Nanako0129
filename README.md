@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.0 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,163 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 91d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.0 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,163 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 92d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 16.2B tokens · 67,005 messages
+last 7 days · 16.6B tokens · 68,922 messages
 
-  claude-opus-5-5     ███████████░░░░░░░░░░░  48.0%     7782M
-  gemini-4-neon       ███████░░░░░░░░░░░░░░░  29.6%     4795M
-  gemini-4-hydrogen-  ██░░░░░░░░░░░░░░░░░░░░   8.2%     1330M
-  claude-sonnet-5-5   ██░░░░░░░░░░░░░░░░░░░░   8.0%     1290M
-  gemini-4-carbon     ░░░░░░░░░░░░░░░░░░░░░░   2.3%      366M
-  claude-fable-5-2    ░░░░░░░░░░░░░░░░░░░░░░   1.6%      255M
+  claude-opus-5-5     ███████████░░░░░░░░░░░  47.7%     7916M
+  gemini-4-neon       ███████░░░░░░░░░░░░░░░  30.1%     4984M
+  gemini-4-hydrogen-  ██░░░░░░░░░░░░░░░░░░░░   8.2%     1366M
+  claude-sonnet-5-5   ██░░░░░░░░░░░░░░░░░░░░   7.8%     1296M
+  gemini-4-carbon     ░░░░░░░░░░░░░░░░░░░░░░   2.2%      366M
+  claude-fable-5-2    ░░░░░░░░░░░░░░░░░░░░░░   1.5%      255M
 ```
 <!-- USAGE:END -->
 
@@ -113,7 +113,7 @@ last 7 days · 16.2B tokens · 67,005 messages
 The same discipline, off the clock — everything below runs at home:
 
 ```console
-Proxmox VE      91d uptime · every service in Compose, every service healthchecked
+Proxmox VE      92d uptime · every service in Compose, every service healthchecked
 Zero trust      Cloudflare Tunnel + Access · 6 tunnels · 21 ZTNA apps · 0 inbound ports
 Home Assistant  140 integrations · 409 entities · 56 devices · one Lovelace panel
 Self-hosted     Immich · Nextcloud AIO · LiteLLM · Open-WebUI · n8n · TrueNAS
