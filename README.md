@@ -41,13 +41,13 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4030 | `v0.13.0` | — | today |
-| **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 721 | `v1.7.1` | — | 10d ago |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4032 | `v0.13.0` | — | today |
+| **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 720 | `v1.7.1` | — | 11d ago |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 556 | `v0.21.0` | — | 9d ago |
-| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 527 | `v2.12.0` | 11.7k | today |
+| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 526 | `v2.12.0` | 11.7k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 88 | `—` | — | 11d ago |
-| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 72 | `v0.9.1` | 476 | today |
-| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.5.0` | 815 | 3d ago |
+| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 72 | `v0.9.1` | 478 | today |
+| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.5.0` | 817 | 3d ago |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 113 | 2mo ago |
 | **[lorenzini](https://github.com/Nanako0129/lorenzini)** | PR-reviewer gates that decide whether a verdict means pass | ★ 17 | `v0.2.5` | — | 23d ago |
 | **[calico-claude](https://github.com/Nanako0129/calico-claude)** | Display-patched Claude Code builds with a verified supply chain | ★ 15 | `v2.1.337-win32-x64` | 566 | today |
@@ -92,11 +92,11 @@ last 7 days · 12.6B tokens · 55,009 messages
 
 <!-- NOW:START -->
 ```console
+2026-12-05  BopoMola            docs(release): v1.0.0 Windows notes follow the measured se
+2026-12-05  BopoMola            docs(site): date v1.0.0 on the planned tag day and the dev
+2026-12-05  BopoMola            docs(release): remove the single-Shift item from the Windo
 2026-12-04  calico-claude       docs(playbook): note where the word-diff fallback actually
 2026-12-04  calico-claude       fix(patch): accept 2.1.337's mod guard, fork return and wo
-2026-12-04  BopoMola            fix(windows): address PendingKey Row 3/8 code review findi
-2026-12-04  BopoMola            fix(windows): add TIP PendingKey 0-byte timeout recovery a
-2026-12-04  BopoMola            fix(windows): refresh ConfigCache learning flags after in-
 ```
 <!-- NOW:END -->
 
