@@ -47,7 +47,7 @@ enough to open a new repo.
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 526 | `v2.13.0` | 11.7k | today |
 | **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 158 | `v1.0.0` | 929 | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 89 | `—` | — | 13d ago |
-| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.5.0` | 852 | today |
+| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.0` | 853 | today |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 113 | 2mo ago |
 | **[lorenzini](https://github.com/Nanako0129/lorenzini)** | PR-reviewer gates that decide whether a verdict means pass | ★ 17 | `v0.2.5` | — | 1d ago |
 | **[calico-claude](https://github.com/Nanako0129/calico-claude)** | Display-patched Claude Code builds with a verified supply chain | ★ 15 | `v2.1.337-win32-x64` | 737 | 2d ago |
@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 17.9B tokens · 75,793 messages
+last 7 days · 17.1B tokens · 73,686 messages
 
-  claude-opus-5-5     ███████████░░░░░░░░░░░  49.3%     8836M
-  gemini-4-neon       ██████░░░░░░░░░░░░░░░░  26.0%     4652M
-  gemini-4-hydrogen-  ██░░░░░░░░░░░░░░░░░░░░   7.3%     1309M
-  claude-sonnet-5-5   ██░░░░░░░░░░░░░░░░░░░░   6.9%     1239M
-  claude-mythos-5-2   █░░░░░░░░░░░░░░░░░░░░░   4.4%      785M
-  claude-fable-5-2    █░░░░░░░░░░░░░░░░░░░░░   3.0%      539M
+  claude-opus-5-5     ███████████░░░░░░░░░░░  47.8%     8189M
+  gemini-4-neon       ██████░░░░░░░░░░░░░░░░  27.9%     4780M
+  gemini-4-hydrogen-  ██░░░░░░░░░░░░░░░░░░░░   7.7%     1328M
+  claude-sonnet-5-5   █░░░░░░░░░░░░░░░░░░░░░   5.8%      991M
+  claude-mythos-5-2   █░░░░░░░░░░░░░░░░░░░░░   4.6%      792M
+  claude-fable-5-2    █░░░░░░░░░░░░░░░░░░░░░   3.2%      551M
 ```
 <!-- USAGE:END -->
 
