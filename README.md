@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,213 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 94d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,213 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 95d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 14.8B tokens · 65,392 messages
+last 7 days · 16.3B tokens · 70,508 messages
 
-  claude-opus-5-5     ███████████░░░░░░░░░░░  48.6%     7171M
-  gemini-4-neon       ██████░░░░░░░░░░░░░░░░  27.7%     4089M
-  gemini-4-hydrogen-  ██░░░░░░░░░░░░░░░░░░░░   7.7%     1144M
-  claude-sonnet-5-5   ██░░░░░░░░░░░░░░░░░░░░   7.2%     1057M
-  claude-mythos-5-2   █░░░░░░░░░░░░░░░░░░░░░   2.9%      427M
-  claude-fable-5-2    █░░░░░░░░░░░░░░░░░░░░░   2.4%      357M
+  claude-opus-5-5     ███████████░░░░░░░░░░░  48.7%     7935M
+  gemini-4-neon       ██████░░░░░░░░░░░░░░░░  26.7%     4345M
+  gemini-4-hydrogen-  ██░░░░░░░░░░░░░░░░░░░░   7.7%     1255M
+  claude-sonnet-5-5   ██░░░░░░░░░░░░░░░░░░░░   7.2%     1178M
+  claude-mythos-5-2   █░░░░░░░░░░░░░░░░░░░░░   3.9%      633M
+  claude-fable-5-2    █░░░░░░░░░░░░░░░░░░░░░   2.6%      421M
 ```
 <!-- USAGE:END -->
 
@@ -94,9 +94,9 @@ last 7 days · 14.8B tokens · 65,392 messages
 ```console
 2026-12-06  BopoMola            docs(site): bust CDN and browser cache for updated /start 
 2026-12-06  BopoMola            docs(site): capture compact Windows settings screenshots f
+2026-12-06  BopoMola            Merge origin/main into exp/abbr-tone
 2026-12-06  Syrtis-Windows      fix(cursor-sync): cap a Quick merge, keep the mode in the 
 2026-12-06  Syrtis-Windows      ci(packaging): re-baseline the Lite win-x64 Setup.exe budg
-2026-12-06  BopoMola            docs(site): replace /start prediction bar screenshot with 
 ```
 <!-- NOW:END -->
 
@@ -113,7 +113,7 @@ last 7 days · 14.8B tokens · 65,392 messages
 The same discipline, off the clock — everything below runs at home:
 
 ```console
-Proxmox VE      94d uptime · every service in Compose, every service healthchecked
+Proxmox VE      95d uptime · every service in Compose, every service healthchecked
 Zero trust      Cloudflare Tunnel + Access · 6 tunnels · 21 ZTNA apps · 0 inbound ports
 Home Assistant  140 integrations · 409 entities · 56 devices · one Lovelace panel
 Self-hosted     Immich · Nextcloud AIO · LiteLLM · Open-WebUI · n8n · TrueNAS
