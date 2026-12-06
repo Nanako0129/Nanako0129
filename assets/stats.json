@@ -1,7 +1,7 @@
 {
  "projects": {
   "BopoMola": {
-   "downloads": 546,
+   "downloads": 575,
    "latest": "v1.0.0",
    "stars": 76
   },
@@ -16,7 +16,7 @@
    "stars": 89
   },
   "Syrtis": {
-   "downloads": 11683,
+   "downloads": 11688,
    "latest": "v2.12.0",
    "stars": 526
   },
@@ -26,7 +26,7 @@
    "stars": 47
   },
   "calico-claude": {
-   "downloads": 566,
+   "downloads": 736,
    "latest": "v2.1.337-win32-x64",
    "stars": 15
   },
