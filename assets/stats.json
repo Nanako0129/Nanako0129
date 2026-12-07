@@ -1,9 +1,9 @@
 {
  "projects": {
   "BopoMola": {
-   "downloads": 1085,
+   "downloads": 1343,
    "latest": "v1.0.0",
-   "stars": 192
+   "stars": 245
   },
   "NyanCogs": {
    "downloads": 0,
@@ -16,12 +16,12 @@
    "stars": 89
   },
   "Syrtis": {
-   "downloads": 11791,
+   "downloads": 11833,
    "latest": "v2.13.0",
    "stars": 527
   },
   "Syrtis-Windows": {
-   "downloads": 860,
+   "downloads": 866,
    "latest": "v1.6.0",
    "stars": 47
   },
@@ -38,7 +38,7 @@
   "coralline": {
    "downloads": 0,
    "latest": "v0.21.0",
-   "stars": 557
+   "stars": 558
   },
   "limpet": {
    "downloads": 26,
@@ -78,7 +78,7 @@
   "sepia": {
    "downloads": 0,
    "latest": "v0.14.0",
-   "stars": 4047
+   "stars": 4051
   },
   "stingray": {
    "downloads": 0,
@@ -97,6 +97,6 @@
   }
  },
  "repos": 41,
- "stars": 6326,
+ "stars": 6384,
  "updated": "2026-12-07"
 }
