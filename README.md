@@ -43,7 +43,7 @@ enough to open a new repo.
 | :-- | :-- | --: | :-- | --: | :-- |
 | **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4079 | `v0.14.0` | — | 3d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 722 | `v1.8.0` | — | 1d ago |
-| **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 558 | `v0.21.0` | — | 14d ago |
+| **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 558 | `v0.21.0` | — | 15d ago |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 530 | `v2.13.0` | 12.0k | today |
 | **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 311 | `v1.1.0` | 2.7k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 89 | `—` | — | 16d ago |
@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 20.0B tokens · 74,851 messages
+last 7 days · 21.5B tokens · 79,942 messages
 
-  claude-opus-5-5     ████████████░░░░░░░░░░  55.3%    11048M
-  gemini-4-neon       █████░░░░░░░░░░░░░░░░░  24.5%     4903M
-  claude-mythos-5-2   ██░░░░░░░░░░░░░░░░░░░░   8.6%     1719M
-  claude-sonnet-5-5   █░░░░░░░░░░░░░░░░░░░░░   4.3%      854M
-  gemini-4-hydrogen-  █░░░░░░░░░░░░░░░░░░░░░   2.9%      590M
-  claude-fable-5-2    █░░░░░░░░░░░░░░░░░░░░░   2.3%      469M
+  claude-opus-5-5     ████████████░░░░░░░░░░  55.7%    11954M
+  gemini-4-neon       █████░░░░░░░░░░░░░░░░░  24.8%     5313M
+  claude-mythos-5-2   ██░░░░░░░░░░░░░░░░░░░░   8.0%     1719M
+  claude-sonnet-5-5   █░░░░░░░░░░░░░░░░░░░░░   4.0%      855M
+  gemini-4-hydrogen-  █░░░░░░░░░░░░░░░░░░░░░   3.4%      720M
+  claude-fable-5-2    ░░░░░░░░░░░░░░░░░░░░░░   2.2%      469M
 ```
 <!-- USAGE:END -->
 
@@ -92,11 +92,11 @@ last 7 days · 20.0B tokens · 74,851 messages
 
 <!-- NOW:START -->
 ```console
+2026-12-10  BopoMola            docs: retitle the adopters section and reword the vChewing
 2026-12-10  BopoMola            docs: describe Project Key at the comparison report's leve
 2026-12-10  BopoMola            docs: list Project Key among projects that adopt BopoMola
 2026-12-10  BopoMola            docs(site): link the Project Key comparison from every foo
 2026-12-10  syrtis              test(quota-history): seed Watching rollover in r4869678157
-2026-12-10  syrtis              refactor(quota-history): unify per-card batch execution an
 ```
 <!-- NOW:END -->
 
