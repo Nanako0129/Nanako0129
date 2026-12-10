@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,471 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 98d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,474 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 98d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -41,13 +41,13 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4076 | `v0.14.0` | — | 2d ago |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4077 | `v0.14.0` | — | 2d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 722 | `v1.8.0` | — | today |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 558 | `v0.21.0` | — | 14d ago |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 530 | `v2.13.0` | 12.0k | today |
-| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 303 | `v1.1.0` | 2.5k | today |
+| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 305 | `v1.1.0` | 2.6k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 89 | `—` | — | 16d ago |
-| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.0` | 875 | 2d ago |
+| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.0` | 876 | 3d ago |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 113 | 2mo ago |
 | **[lorenzini](https://github.com/Nanako0129/lorenzini)** | PR-reviewer gates that decide whether a verdict means pass | ★ 17 | `v0.2.5` | — | 4d ago |
 | **[calico-claude](https://github.com/Nanako0129/calico-claude)** | Display-patched Claude Code builds with a verified supply chain | ★ 15 | `v2.1.337-win32-x64` | 737 | 5d ago |
@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 17.3B tokens · 65,968 messages
+last 7 days · 18.4B tokens · 69,499 messages
 
-  claude-opus-5-5     ████████████░░░░░░░░░░  53.7%     9284M
-  gemini-4-neon       █████░░░░░░░░░░░░░░░░░  24.8%     4286M
-  claude-mythos-5-2   ██░░░░░░░░░░░░░░░░░░░░   8.2%     1418M
-  claude-sonnet-5-5   █░░░░░░░░░░░░░░░░░░░░░   4.9%      850M
-  gemini-4-hydrogen-  █░░░░░░░░░░░░░░░░░░░░░   3.4%      587M
-  claude-fable-5-2    █░░░░░░░░░░░░░░░░░░░░░   2.7%      469M
+  claude-opus-5-5     ████████████░░░░░░░░░░  53.9%     9930M
+  gemini-4-neon       █████░░░░░░░░░░░░░░░░░  24.3%     4476M
+  claude-mythos-5-2   ██░░░░░░░░░░░░░░░░░░░░   9.2%     1702M
+  claude-sonnet-5-5   █░░░░░░░░░░░░░░░░░░░░░   4.6%      850M
+  gemini-4-hydrogen-  █░░░░░░░░░░░░░░░░░░░░░   3.2%      590M
+  claude-fable-5-2    █░░░░░░░░░░░░░░░░░░░░░   2.5%      469M
 ```
 <!-- USAGE:END -->
 
@@ -92,11 +92,11 @@ last 7 days · 17.3B tokens · 65,968 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-09  tokscale-core       test(message-cache): serialize raw-checkpoint round-trip t
-2026-12-09  tokscale-core       perf(message-cache): release clean Claude entries, lazily 
-2026-12-09  BopoMola            fix(pinyin): refine CommitFinished tail stripping and patt
-2026-12-09  BopoMola            fix(pinyin): resolve debug underflow and all CodeRabbit re
-2026-12-09  BopoMola            chore(pinyin): merge origin/main (PR #319 macOS 14 and PR 
+2026-12-10  BopoMola            eval: add reported typo for wen-de-yi-pi (row 208)
+2026-12-10  tokscale-core       perf(streaming): pre-filter before clone/price, cache date
+2026-12-10  syrtis              test(quota-history): assert persisted file validity before
+2026-12-10  BopoMola            Merge origin/main into feat/win-candidate-forward
+2026-12-09  syrtis              refactor(quota-history): leave cache empty after mutating 
 ```
 <!-- NOW:END -->
 
@@ -177,4 +177,4 @@ me in English.
 ~ ❯ exit
 ```
 
-<sub>This page rebuilds itself every six hours · last sync: 2026-12-09 · <a href="https://github.com/Nanako0129/Nanako0129/blob/main/scripts/update_readme.py">how</a></sub>
+<sub>This page rebuilds itself every six hours · last sync: 2026-12-10 · <a href="https://github.com/Nanako0129/Nanako0129/blob/main/scripts/update_readme.py">how</a></sub>
