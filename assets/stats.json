@@ -1,9 +1,9 @@
 {
  "projects": {
   "BopoMola": {
-   "downloads": 2667,
+   "downloads": 2698,
    "latest": "v1.1.0",
-   "stars": 311
+   "stars": 312
   },
   "NyanCogs": {
    "downloads": 0,
@@ -16,12 +16,12 @@
    "stars": 89
   },
   "Syrtis": {
-   "downloads": 12012,
+   "downloads": 12021,
    "latest": "v2.13.0",
    "stars": 530
   },
   "Syrtis-Windows": {
-   "downloads": 883,
+   "downloads": 886,
    "latest": "v1.6.0",
    "stars": 47
   },
@@ -97,6 +97,6 @@
   }
  },
  "repos": 41,
- "stars": 6482,
- "updated": "2026-12-10"
+ "stars": 6483,
+ "updated": "2026-12-11"
 }

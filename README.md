@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,482 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 99d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,483 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 99d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -45,13 +45,13 @@ enough to open a new repo.
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 722 | `v1.8.0` | — | 1d ago |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 558 | `v0.21.0` | — | 15d ago |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 530 | `v2.13.0` | 12.0k | today |
-| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 311 | `v1.1.0` | 2.7k | today |
-| **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 89 | `—` | — | 16d ago |
-| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.0` | 883 | 3d ago |
+| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 312 | `v1.1.0` | 2.7k | today |
+| **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 89 | `—` | — | 17d ago |
+| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.0` | 886 | 3d ago |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 113 | 2mo ago |
-| **[lorenzini](https://github.com/Nanako0129/lorenzini)** | PR-reviewer gates that decide whether a verdict means pass | ★ 17 | `v0.2.5` | — | 4d ago |
-| **[calico-claude](https://github.com/Nanako0129/calico-claude)** | Display-patched Claude Code builds with a verified supply chain | ★ 15 | `v2.1.337-win32-x64` | 737 | 5d ago |
-| **[stingray](https://github.com/Nanako0129/stingray)** | Stop hook that catches the turn that ends half-done | ★ 12 | `v0.3.9` | — | 12d ago |
+| **[lorenzini](https://github.com/Nanako0129/lorenzini)** | PR-reviewer gates that decide whether a verdict means pass | ★ 17 | `v0.2.5` | — | 5d ago |
+| **[calico-claude](https://github.com/Nanako0129/calico-claude)** | Display-patched Claude Code builds with a verified supply chain | ★ 15 | `v2.1.337-win32-x64` | 737 | 6d ago |
+| **[stingray](https://github.com/Nanako0129/stingray)** | Stop hook that catches the turn that ends half-done | ★ 12 | `v0.3.9` | — | 13d ago |
 | **[computer-use-fast](https://github.com/Nanako0129/computer-use-fast)** | macOS GUI tasks for coding agents in one or two turns | ★ 9 | `—` | — | 2mo ago |
 | **[NyanCogs](https://github.com/Nanako0129/NyanCogs)** | Cogs for Red Discord Bot | ★ 7 | `—` | — | 1mo ago |
 | **[nacre](https://github.com/Nanako0129/nacre)** | LuCI theme for OpenWrt in coralline's palette | ★ 6 | `v0.2.1` | 28 | 2mo ago |
@@ -75,13 +75,13 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 21.5B tokens · 79,942 messages
+last 7 days · 21.3B tokens · 79,046 messages
 
-  claude-opus-5-5     ████████████░░░░░░░░░░  55.7%    11954M
-  gemini-4-neon       █████░░░░░░░░░░░░░░░░░  24.8%     5313M
-  claude-mythos-5-2   ██░░░░░░░░░░░░░░░░░░░░   8.0%     1719M
-  claude-sonnet-5-5   █░░░░░░░░░░░░░░░░░░░░░   4.0%      855M
-  gemini-4-hydrogen-  █░░░░░░░░░░░░░░░░░░░░░   3.4%      720M
+  claude-opus-5-5     ████████████░░░░░░░░░░  53.4%    11369M
+  gemini-4-neon       ██████░░░░░░░░░░░░░░░░  27.8%     5922M
+  claude-mythos-5-2   ██░░░░░░░░░░░░░░░░░░░░   7.4%     1575M
+  claude-sonnet-5-5   █░░░░░░░░░░░░░░░░░░░░░   4.0%      845M
+  gemini-4-hydrogen-  █░░░░░░░░░░░░░░░░░░░░░   3.7%      796M
   claude-fable-5-2    ░░░░░░░░░░░░░░░░░░░░░░   2.2%      469M
 ```
 <!-- USAGE:END -->
@@ -92,11 +92,11 @@ last 7 days · 21.5B tokens · 79,942 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-10  BopoMola            docs: retitle the adopters section and reword the vChewing
-2026-12-10  BopoMola            docs: describe Project Key at the comparison report's leve
-2026-12-10  BopoMola            docs: list Project Key among projects that adopt BopoMola
-2026-12-10  BopoMola            docs(site): link the Project Key comparison from every foo
-2026-12-10  syrtis              test(quota-history): seed Watching rollover in r4869678157
+2026-12-10  BopoMola            feat(win): enlarge taskbar mode icon to match Windows tray
+2026-12-10  BopoMola            feat(windows): add candidate window font size setting (sta
+2026-12-10  BopoMola            fix(mmap): address CodeRabbit review findings on PR #362
+2026-12-10  syrtis              test(selftest): remove fixed sleeps from union-scan cancel
+2026-12-10  syrtis              test(selftest): synchronize union-scan eviction checks wit
 ```
 <!-- NOW:END -->
 
