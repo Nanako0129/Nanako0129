@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,488 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 100d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,492 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 100d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -41,11 +41,11 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4081 | `v0.14.0` | — | 4d ago |
-| **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 722 | `v1.8.0` | — | 1d ago |
-| **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 559 | `v0.21.0` | — | 15d ago |
-| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 530 | `v2.13.1` | 12.0k | today |
-| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 314 | `v1.1.0` | 2.8k | today |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4082 | `v0.14.0` | — | 4d ago |
+| **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 722 | `v1.8.0` | — | 2d ago |
+| **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.21.0` | — | 15d ago |
+| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 530 | `v2.13.1` | 12.1k | today |
+| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 316 | `v1.1.0` | 2.8k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 89 | `—` | — | 17d ago |
 | **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.0` | 886 | 4d ago |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 113 | 2mo ago |
@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 22.6B tokens · 84,134 messages
+last 7 days · 23.0B tokens · 85,534 messages
 
-  claude-opus-5-5     ████████████░░░░░░░░░░  52.4%    11828M
-  gemini-4-neon       ██████░░░░░░░░░░░░░░░░  29.5%     6657M
-  claude-mythos-5-2   ██░░░░░░░░░░░░░░░░░░░░   7.0%     1575M
-  claude-sonnet-5-5   █░░░░░░░░░░░░░░░░░░░░░   3.9%      879M
-  gemini-4-hydrogen-  █░░░░░░░░░░░░░░░░░░░░░   3.8%      863M
-  claude-fable-5-2    ░░░░░░░░░░░░░░░░░░░░░░   2.1%      469M
+  claude-opus-5-5     ████████████░░░░░░░░░░  53.0%    12206M
+  gemini-4-neon       ██████░░░░░░░░░░░░░░░░  29.1%     6708M
+  claude-mythos-5-2   ██░░░░░░░░░░░░░░░░░░░░   6.8%     1575M
+  claude-sonnet-5-5   █░░░░░░░░░░░░░░░░░░░░░   3.8%      879M
+  gemini-4-hydrogen-  █░░░░░░░░░░░░░░░░░░░░░   3.8%      873M
+  claude-fable-5-2    ░░░░░░░░░░░░░░░░░░░░░░   2.0%      469M
 ```
 <!-- USAGE:END -->
 
@@ -92,11 +92,11 @@ last 7 days · 22.6B tokens · 84,134 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-11  BopoMola            merge(linux): reconcile origin/main (PR #374) into perf/li
+2026-12-11  BopoMola            docs(site): align the unreleased legal pack line with the 
+2026-12-11  BopoMola            docs(spec): name both effects of set_ascii in Flypy
+2026-12-11  BopoMola            docs: settle the review notes deferred from #357, #368 and
 2026-12-11  syrtis              fix(release): align signed figures and qualify cache, time
-2026-12-11  BopoMola            chore(linux): update data-tree.sha256 and data-version for
 2026-12-11  syrtis              chore(release): add release notes for v2.13.1
-2026-12-11  BopoMola            merge(linux,docs): reconcile origin/main (7ab98fe0) into p
 ```
 <!-- NOW:END -->
 
