@@ -1,7 +1,7 @@
 {
  "projects": {
   "BopoMola": {
-   "downloads": 2736,
+   "downloads": 2777,
    "latest": "v1.1.0",
    "stars": 313
   },
@@ -16,7 +16,7 @@
    "stars": 89
   },
   "Syrtis": {
-   "downloads": 12025,
+   "downloads": 12034,
    "latest": "v2.13.0",
    "stars": 530
   },
@@ -38,7 +38,7 @@
   "coralline": {
    "downloads": 0,
    "latest": "v0.21.0",
-   "stars": 558
+   "stars": 559
   },
   "limpet": {
    "downloads": 26,
@@ -97,6 +97,6 @@
   }
  },
  "repos": 41,
- "stars": 6484,
+ "stars": 6485,
  "updated": "2026-12-11"
 }
