@@ -43,14 +43,14 @@ enough to open a new repo.
 | :-- | :-- | --: | :-- | --: | :-- |
 | **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4089 | `v0.14.0` | — | 5d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 722 | `v1.8.0` | — | 3d ago |
-| **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.21.0` | — | 16d ago |
+| **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.21.0` | — | 17d ago |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 530 | `v2.13.1` | 12.2k | today |
-| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 324 | `v1.1.0` | 2.9k | today |
+| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 324 | `v1.1.0` | 3.0k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 89 | `—` | — | 18d ago |
 | **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.0` | 887 | 5d ago |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 113 | 2mo ago |
 | **[lorenzini](https://github.com/Nanako0129/lorenzini)** | PR-reviewer gates that decide whether a verdict means pass | ★ 17 | `v0.2.5` | — | 6d ago |
-| **[calico-claude](https://github.com/Nanako0129/calico-claude)** | Display-patched Claude Code builds with a verified supply chain | ★ 15 | `v2.1.337-win32-x64` | 738 | today |
+| **[calico-claude](https://github.com/Nanako0129/calico-claude)** | Display-patched Claude Code builds with a verified supply chain | ★ 15 | `v2.1.337-win32-x64` | 738 | 1d ago |
 | **[stingray](https://github.com/Nanako0129/stingray)** | Stop hook that catches the turn that ends half-done | ★ 12 | `v0.3.9` | — | 14d ago |
 | **[computer-use-fast](https://github.com/Nanako0129/computer-use-fast)** | macOS GUI tasks for coding agents in one or two turns | ★ 9 | `—` | — | 2mo ago |
 | **[NyanCogs](https://github.com/Nanako0129/NyanCogs)** | Cogs for Red Discord Bot | ★ 7 | `—` | — | 1mo ago |
@@ -92,11 +92,11 @@ last 7 days · 22.7B tokens · 81,448 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-12  BopoMola            docs(windows-settings): name the failed-write case where a
-2026-12-12  BopoMola            Merge origin/main (a62f19b6, PR #353 ARM64X TIP) into feat
-2026-12-11  BopoMola            fix(windows): Restore default writes the scheme before dro
-2026-12-11  BopoMola            fix(windows): Restore default writes the registry before d
-2026-12-11  BopoMola            test(windows): accept the LA alias for the built-in Admini
+2026-12-12  BopoMola            docs(release): correct the lytune claim and the Windows pa
+2026-12-12  BopoMola            docs(release): count the 還 reading fix in lexicon entries,
+2026-12-12  BopoMola            docs(site,readme): align v1.2.0 statements found inconsist
+2026-12-12  BopoMola            docs(release): add v1.2.0 release notes; date the v1.2.0 m
+2026-12-12  BopoMola            docs(site): switch the website and READMEs to v1.2.0
 ```
 <!-- NOW:END -->
 
