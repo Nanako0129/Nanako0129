@@ -41,11 +41,11 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4089 | `v0.14.0` | — | 5d ago |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4089 | `v0.14.0` | — | 6d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 722 | `v1.8.0` | — | 3d ago |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.21.0` | — | 17d ago |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 530 | `v2.13.1` | 12.2k | today |
-| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 331 | `v1.2.0` | 3.1k | today |
+| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 331 | `v1.2.1` | 3.1k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 89 | `—` | — | 19d ago |
 | **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.0` | 887 | 6d ago |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 113 | 2mo ago |
@@ -92,11 +92,11 @@ last 7 days · 17.1B tokens · 60,176 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-13  BopoMola            docs(site): align v1.2.1 bundled-model line, explicit v1.2
-2026-12-13  BopoMola            docs(release): prepare v1.2.1 release notes, website updat
-2026-12-13  BopoMola            test(macos): update DiagLogTests toggleAppChat lineAsks fo
-2026-12-12  BopoMola            fix(core): show English completion prediction row for dire
-2026-12-12  BopoMola            docs: memory range covers the first 613 dev rows over two 
+2026-12-13  tokscale-core       test(streaming): reuse scanner-discovered paths for cross-
+2026-12-13  tokscale-core       test(streaming): use native path separators for Claude cac
+2026-12-13  tokscale-core       perf(message-cache): zero-clone cache-hit replay and O(1) 
+2026-12-13  BopoMola            chore(linux): sync Debian 12 predidx-core.sjpi hash in dat
+2026-12-13  BopoMola            feat(lexicon): fix astronomical overlay readings and allow
 ```
 <!-- NOW:END -->
 

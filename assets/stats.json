@@ -1,8 +1,8 @@
 {
  "projects": {
   "BopoMola": {
-   "downloads": 3107,
-   "latest": "v1.2.0",
+   "downloads": 3124,
+   "latest": "v1.2.1",
    "stars": 331
   },
   "NyanCogs": {
@@ -16,7 +16,7 @@
    "stars": 89
   },
   "Syrtis": {
-   "downloads": 12196,
+   "downloads": 12198,
    "latest": "v2.13.1",
    "stars": 530
   },
