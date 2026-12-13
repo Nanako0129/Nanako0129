@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,515 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 102d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,519 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 102d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -41,11 +41,11 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4089 | `v0.14.0` | — | 6d ago |
-| **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 722 | `v1.8.0` | — | 3d ago |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4091 | `v0.14.0` | — | 6d ago |
+| **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 722 | `v1.8.0` | — | 4d ago |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.21.0` | — | 17d ago |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 530 | `v2.13.1` | 12.2k | today |
-| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 331 | `v1.2.1` | 3.1k | today |
+| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 333 | `v1.2.1` | 3.2k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 89 | `—` | — | 19d ago |
 | **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.0` | 887 | 6d ago |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 113 | 2mo ago |
@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 17.6B tokens · 62,346 messages
+last 7 days · 18.7B tokens · 67,428 messages
 
-  claude-opus-5-5     ████████████░░░░░░░░░░  53.1%     9358M
-  gemini-4-neon       ████████░░░░░░░░░░░░░░  34.7%     6113M
-  claude-mythos-5-2   █░░░░░░░░░░░░░░░░░░░░░   5.7%     1004M
-  gemini-4-hydrogen-  █░░░░░░░░░░░░░░░░░░░░░   3.1%      545M
-  claude-sonnet-5-5   ░░░░░░░░░░░░░░░░░░░░░░   1.8%      310M
-  claude-haiku-5-5    ░░░░░░░░░░░░░░░░░░░░░░   0.7%      125M
+  claude-opus-5-5     ███████████░░░░░░░░░░░  50.1%     9358M
+  gemini-4-neon       ████████░░░░░░░░░░░░░░  37.8%     7054M
+  claude-mythos-5-2   █░░░░░░░░░░░░░░░░░░░░░   5.4%     1004M
+  gemini-4-hydrogen-  █░░░░░░░░░░░░░░░░░░░░░   3.0%      569M
+  claude-sonnet-5-5   ░░░░░░░░░░░░░░░░░░░░░░   1.7%      310M
+  gemini-4-neon-s     ░░░░░░░░░░░░░░░░░░░░░░   0.7%      138M
 ```
 <!-- USAGE:END -->
 
@@ -92,11 +92,11 @@ last 7 days · 17.6B tokens · 62,346 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-13  tokscale-core       test(streaming): reuse scanner-discovered paths for cross-
-2026-12-13  tokscale-core       test(streaming): use native path separators for Claude cac
-2026-12-13  tokscale-core       perf(message-cache): zero-clone cache-hit replay and O(1) 
-2026-12-13  BopoMola            chore(linux): sync Debian 12 predidx-core.sjpi hash in dat
-2026-12-13  BopoMola            feat(lexicon): fix astronomical overlay readings and allow
+2026-12-13  BopoMola            fix(windows): refuse Ctrl+keypad in may_eat before composi
+2026-12-13  BopoMola            fix(windows): short-circuit empty-composition keypad keys 
+2026-12-13  Syrtis-Agent        chore(engine): advance tokscale-core pin to e4d3f990 (Wave
+2026-12-13  tokscale-core       perf(tail): add single-pass incremental local tail scan AP
+2026-12-13  tokscale-core       perf(sessions): add zero-DOM Codex parsing, Claude pre-fil
 ```
 <!-- NOW:END -->
 
