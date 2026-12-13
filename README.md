@@ -47,7 +47,7 @@ enough to open a new repo.
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 530 | `v2.13.1` | 12.2k | today |
 | **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 335 | `v1.2.2` | 3.3k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 89 | `—` | — | 20d ago |
-| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.0` | 887 | today |
+| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.1` | 887 | today |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 113 | 2mo ago |
 | **[lorenzini](https://github.com/Nanako0129/lorenzini)** | PR-reviewer gates that decide whether a verdict means pass | ★ 17 | `v0.2.5` | — | 8d ago |
 | **[calico-claude](https://github.com/Nanako0129/calico-claude)** | Display-patched Claude Code builds with a verified supply chain | ★ 15 | `v2.1.337-win32-x64` | 739 | 2d ago |
@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 18.7B tokens · 67,428 messages
+last 7 days · 16.3B tokens · 60,667 messages
 
-  claude-opus-5-5     ███████████░░░░░░░░░░░  50.1%     9358M
-  gemini-4-neon       ████████░░░░░░░░░░░░░░  37.8%     7054M
-  claude-mythos-5-2   █░░░░░░░░░░░░░░░░░░░░░   5.4%     1004M
-  gemini-4-hydrogen-  █░░░░░░░░░░░░░░░░░░░░░   3.0%      569M
-  claude-sonnet-5-5   ░░░░░░░░░░░░░░░░░░░░░░   1.7%      310M
-  gemini-4-neon-s     ░░░░░░░░░░░░░░░░░░░░░░   0.7%      138M
+  claude-opus-5-5     ██████████░░░░░░░░░░░░  47.0%     7683M
+  gemini-4-neon       █████████░░░░░░░░░░░░░  41.6%     6793M
+  claude-mythos-5-2   █░░░░░░░░░░░░░░░░░░░░░   4.4%      719M
+  gemini-4-hydrogen-  █░░░░░░░░░░░░░░░░░░░░░   3.1%      503M
+  claude-sonnet-5-5   ░░░░░░░░░░░░░░░░░░░░░░   1.7%      277M
+  gemini-4-neon-s     ░░░░░░░░░░░░░░░░░░░░░░   1.1%      182M
 ```
 <!-- USAGE:END -->
 
