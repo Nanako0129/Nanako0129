@@ -75,7 +75,7 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 17.1B tokens · 60,175 messages
+last 7 days · 17.1B tokens · 60,176 messages
 
   claude-opus-5-5     ████████████░░░░░░░░░░  54.6%     9358M
   gemini-4-neon       ███████░░░░░░░░░░░░░░░  33.3%     5702M
