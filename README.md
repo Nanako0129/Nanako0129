@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,525 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 102d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,527 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 102d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -41,7 +41,7 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4094 | `v0.14.0` | — | 6d ago |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4096 | `v0.14.0` | — | 6d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 722 | `v1.8.0` | — | 4d ago |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.21.0` | — | 18d ago |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 530 | `v2.13.2` | 12.3k | today |
@@ -92,11 +92,11 @@ last 7 days · 16.9B tokens · 63,157 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-14  Syrtis-Windows      chore(release): point Scoop and the README at the publishe
-2026-12-13  BopoMola            fix(core): fail closed on out-of-range V2 successor ids in
-2026-12-13  BopoMola            test(core): drop live V2 Lm handle before temp dir cleanup
-2026-12-13  BopoMola            feat(core): add Dense SJLM0002 v2.0 bigram reader over Blo
-2026-12-13  Syrtis-Windows      docs(release): remove literal wildcard asterisk from v1.6.
+2026-12-14  syrtis              fix(updater): unify readiness-gated pending request draini
+2026-12-14  syrtis              fix(updater): observe Sparkle canCheckForUpdates via KVO t
+2026-12-14  syrtis              fix(updater): queue interactive update checks that arrive 
+2026-12-14  Syrtis-Windows      fix(updater): re-offer suppressed background check when a 
+2026-12-14  syrtis              fix(updater): shorten background probe cadence, add activi
 ```
 <!-- NOW:END -->
 
