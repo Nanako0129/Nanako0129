@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,535 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 103d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,536 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 104d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -41,13 +41,13 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4099 | `v0.14.0` | — | 7d ago |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4099 | `v0.14.0` | — | 8d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 722 | `v1.8.0` | — | 5d ago |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.21.0` | — | 19d ago |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 531 | `v2.13.2` | 12.4k | today |
-| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 341 | `v1.2.2` | 3.7k | today |
+| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 342 | `v1.2.2` | 3.7k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 88 | `—` | — | 21d ago |
-| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.1` | 898 | today |
+| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.1` | 899 | today |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 113 | 2mo ago |
 | **[lorenzini](https://github.com/Nanako0129/lorenzini)** | PR-reviewer gates that decide whether a verdict means pass | ★ 17 | `v0.2.5` | — | 9d ago |
 | **[calico-claude](https://github.com/Nanako0129/calico-claude)** | Display-patched Claude Code builds with a verified supply chain | ★ 15 | `v2.1.337-win32-x64` | 739 | 3d ago |
@@ -75,13 +75,13 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 16.6B tokens · 65,059 messages
+last 7 days · 17.3B tokens · 67,934 messages
 
-  gemini-4-neon       ███████████░░░░░░░░░░░  50.1%     8334M
-  claude-opus-5-5     █████████░░░░░░░░░░░░░  39.3%     6542M
-  gemini-4-hydrogen-  █░░░░░░░░░░░░░░░░░░░░░   3.6%      593M
-  claude-mythos-5-2   █░░░░░░░░░░░░░░░░░░░░░   3.1%      510M
-  claude-sonnet-5-5   ░░░░░░░░░░░░░░░░░░░░░░   1.7%      277M
+  gemini-4-neon       ███████████░░░░░░░░░░░  51.5%     8884M
+  claude-opus-5-5     ████████░░░░░░░░░░░░░░  37.9%     6542M
+  gemini-4-hydrogen-  █░░░░░░░░░░░░░░░░░░░░░   3.9%      676M
+  claude-mythos-5-2   █░░░░░░░░░░░░░░░░░░░░░   3.0%      510M
+  claude-sonnet-5-5   ░░░░░░░░░░░░░░░░░░░░░░   1.6%      277M
   gemini-4-neon-s     ░░░░░░░░░░░░░░░░░░░░░░   1.1%      182M
 ```
 <!-- USAGE:END -->
@@ -92,11 +92,11 @@ last 7 days · 16.6B tokens · 65,059 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-14  BopoMola            feat(linux): add Simplified Chinese output toggle via Open
-2026-12-14  BopoMola            feat(windows/setup-ui): embed Noto Serif TC Bold subset fo
+2026-12-15  BopoMola            feat(linux): add Shift+Enter commit-only mode across IBus,
+2026-12-15  BopoMola            fix(release/windows): address CodeRabbit review and strict
+2026-12-15  BopoMola            feat(release/windows): add isolated Authenticode signing p
 2026-12-14  Syrtis-Windows      docs(vendor): align resolver contract v7 note with syrtis-
 2026-12-14  syrtis              docs(vendor): align resolver contract v7 note with syrtis-
-2026-12-14  syrtis              chore(engine): advance lockstep tokscale-core and syrtis-a
 ```
 <!-- NOW:END -->
 
@@ -113,7 +113,7 @@ last 7 days · 16.6B tokens · 65,059 messages
 The same discipline, off the clock — everything below runs at home:
 
 ```console
-Proxmox VE      103d uptime · every service in Compose, every service healthchecked
+Proxmox VE      104d uptime · every service in Compose, every service healthchecked
 Zero trust      Cloudflare Tunnel + Access · 6 tunnels · 21 ZTNA apps · 0 inbound ports
 Home Assistant  140 integrations · 409 entities · 56 devices · one Lovelace panel
 Self-hosted     Immich · Nextcloud AIO · LiteLLM · Open-WebUI · n8n · TrueNAS
