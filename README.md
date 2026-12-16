@@ -46,7 +46,7 @@ enough to open a new repo.
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.21.0` | — | today |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 531 | `v2.13.2` | 12.5k | today |
 | **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 345 | `v1.2.2` | 3.9k | today |
-| **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 88 | `—` | — | 22d ago |
+| **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 88 | `—` | — | 23d ago |
 | **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.1` | 907 | 1d ago |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 113 | 2mo ago |
 | **[lorenzini](https://github.com/Nanako0129/lorenzini)** | PR-reviewer gates that decide whether a verdict means pass | ★ 17 | `v0.2.5` | — | 11d ago |
@@ -92,11 +92,11 @@ last 7 days · 19.4B tokens · 74,628 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-16  BopoMola            docs(linux): the dry-run .deb files are covered via their 
-2026-12-16  BopoMola            docs(linux): word the dry-run replay limit precisely (LINU
-2026-12-16  BopoMola            fix(release): keep the dry run's signed Linux artifacts on
-2026-12-16  BopoMola            fix(linux): let the 0.0.0 release dry run install under da
-2026-12-15  NyanCogs            feat(embedfixer): add fzthreads as default Threads provide
+2026-12-16  coralline           fix(pi): reject impossible timestamps; a bad Ultra reset v
+2026-12-16  coralline           fix(pi): infer Ultra's omitted zero only from a plausible 
+2026-12-16  coralline           feat(pi): Google AI Ultra monthly allowance in the 7d slot
+2026-12-16  pilotfish           fix(plugin-pi): refuse extension providers for every role 
+2026-12-16  pilotfish           fix(plugin-pi): keep the Task prefix on stdin and fail clo
 ```
 <!-- NOW:END -->
 
