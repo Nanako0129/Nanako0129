@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,540 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 104d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 41 sources (git), 6,541 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 104d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -41,11 +41,11 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4101 | `v0.14.0` | — | 8d ago |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4101 | `v0.14.0` | — | 9d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 723 | `v1.8.0` | — | 6d ago |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.21.0` | — | 20d ago |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 531 | `v2.13.2` | 12.5k | today |
-| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 343 | `v1.2.2` | 3.8k | today |
+| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 344 | `v1.2.2` | 3.9k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 88 | `—` | — | 22d ago |
 | **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.1` | 907 | today |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 113 | 2mo ago |
@@ -92,11 +92,11 @@ last 7 days · 16.9B tokens · 67,181 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-16  BopoMola            fix(linux): allow 0.0.0 dry-run version in installed fcitx
+2026-12-16  BopoMola            fix(linux): declare the acgmeme pack CC0-1.0 in its own co
+2026-12-16  BopoMola            feat(packs): wire the acgmeme pack into the macOS shell an
+2026-12-16  BopoMola            test(c-abi): update abi_smoke check 805-807 for PRED-CHAIN
 2026-12-15  NyanCogs            feat(embedfixer): add fzthreads as default Threads provide
 2026-12-15  Syrtis-Windows      fix(signing): retry and fail over across TSA URLs on nativ
-2026-12-15  Syrtis-Windows      fix(packaging): harden process timeout, partial argfile cl
-2026-12-15  Syrtis-Windows      fix(packaging): strip extraneous explicit SIDs in Set-Owne
 ```
 <!-- NOW:END -->
 
