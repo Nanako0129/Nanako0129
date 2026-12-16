@@ -44,7 +44,7 @@ enough to open a new repo.
 | **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4101 | `v0.14.0` | — | 8d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 723 | `v1.8.0` | — | 6d ago |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.21.0` | — | 20d ago |
-| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 531 | `v2.13.2` | 12.5k | 1d ago |
+| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 531 | `v2.13.2` | 12.5k | today |
 | **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 342 | `v1.2.2` | 3.8k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 88 | `—` | — | 22d ago |
 | **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.1` | 907 | today |
@@ -75,10 +75,10 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 16.7B tokens · 66,559 messages
+last 7 days · 16.9B tokens · 67,181 messages
 
-  gemini-4-neon       ████████████░░░░░░░░░░  54.8%     9142M
-  claude-opus-5-5     ████████░░░░░░░░░░░░░░  35.2%     5874M
+  gemini-4-neon       ████████████░░░░░░░░░░  54.8%     9242M
+  claude-opus-5-5     ████████░░░░░░░░░░░░░░  35.3%     5959M
   gemini-4-hydrogen-  █░░░░░░░░░░░░░░░░░░░░░   4.2%      707M
   claude-mythos-5-2   █░░░░░░░░░░░░░░░░░░░░░   2.9%      487M
   claude-sonnet-5-5   ░░░░░░░░░░░░░░░░░░░░░░   1.2%      206M
@@ -92,11 +92,11 @@ last 7 days · 16.7B tokens · 66,559 messages
 
 <!-- NOW:START -->
 ```console
+2026-12-16  BopoMola            fix(linux): allow 0.0.0 dry-run version in installed fcitx
 2026-12-15  BopoMola            fix(docs): block multi-key GPG smuggling and ignore relati
-2026-12-15  BopoMola            docs(linux): verify downloaded GPG key before install and 
-2026-12-15  BopoMola            feat(linux): activate production GPG keyring, fingerprint,
 2026-12-15  NyanCogs            feat(embedfixer): add fzthreads as default Threads provide
 2026-12-15  Syrtis-Windows      fix(signing): retry and fail over across TSA URLs on nativ
+2026-12-15  Syrtis-Windows      fix(packaging): harden process timeout, partial argfile cl
 ```
 <!-- NOW:END -->
 
@@ -177,4 +177,4 @@ me in English.
 ~ ❯ exit
 ```
 
-<sub>This page rebuilds itself every six hours · last sync: 2026-12-15 · <a href="https://github.com/Nanako0129/Nanako0129/blob/main/scripts/update_readme.py">how</a></sub>
+<sub>This page rebuilds itself every six hours · last sync: 2026-12-16 · <a href="https://github.com/Nanako0129/Nanako0129/blob/main/scripts/update_readme.py">how</a></sub>
