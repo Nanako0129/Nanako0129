@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 42 sources (git), 6,545 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 105d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 42 sources (git), 6,547 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 105d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -92,11 +92,11 @@ last 7 days · 14.8B tokens · 59,091 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-17  prismantis-pi       fix(ci): vendor presets palettes and locate pi package for
-2026-12-17  prismantis-pi       feat(pi-patch): patched pi core, auto-release, auto-update
-2026-12-16  coralline           fix(pi): a failed status read clears subagent rows; a bran
-2026-12-16  prismantis-pi       fix(figure): draw figure blocks on a full-width toolPendin
-2026-12-16  coralline           fix(pi): swap only the current branch's subagent spend, as
+2026-12-17  prismantis-pi       feat(png): add ▣ open button that opens art PNG in Orca im
+2026-12-17  prismantis-pi       feat(png): ▣ png copy button renders art to PNG on macOS c
+2026-12-17  prismantis-pi       chore(patch): regenerate pi.patch with table copy links
+2026-12-17  prismantis-pi       feat(copy): prismantis-style copy buttons (diagram source/
+2026-12-17  prismantis-pi       fix(streaming): render figures/diagrams while streaming; a
 ```
 <!-- NOW:END -->
 
