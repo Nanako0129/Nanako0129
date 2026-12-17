@@ -1,7 +1,7 @@
 {
  "projects": {
   "BopoMola": {
-   "downloads": 3976,
+   "downloads": 4018,
    "latest": "v1.2.2",
    "stars": 346
   },
@@ -16,7 +16,7 @@
    "stars": 88
   },
   "Syrtis": {
-   "downloads": 12517,
+   "downloads": 12530,
    "latest": "v2.13.2",
    "stars": 531
   },
@@ -37,7 +37,7 @@
   },
   "coralline": {
    "downloads": 0,
-   "latest": "v0.21.0",
+   "latest": "v0.22.0",
    "stars": 560
   },
   "limpet": {
@@ -78,7 +78,7 @@
   "sepia": {
    "downloads": 0,
    "latest": "v0.14.0",
-   "stars": 4105
+   "stars": 4106
   },
   "stingray": {
    "downloads": 0,
@@ -97,6 +97,6 @@
   }
  },
  "repos": 42,
- "stars": 6549,
+ "stars": 6550,
  "updated": "2026-12-17"
 }
