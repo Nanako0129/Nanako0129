@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 42 sources (git), 6,567 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 107d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 42 sources (git), 6,568 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 107d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -41,7 +41,7 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4115 | `v0.14.0` | — | 11d ago |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4116 | `v0.14.0` | — | 12d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 723 | `v1.8.0` | — | 1d ago |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 561 | `v0.22.0` | — | today |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 531 | `v2.13.2` | 12.6k | today |
@@ -92,11 +92,11 @@ last 7 days · 18.2B tokens · 65,335 messages
 
 <!-- NOW:START -->
 ```console
+2026-12-19  BopoMola            fix(windows): connect first on a direct OnKeyDown only for
+2026-12-19  BopoMola            fix(windows): Caps on, a new process's first letter compos
+2026-12-19  BopoMola            fix(windows): Caps on, Shift+letter with an empty composit
 2026-12-18  prismantis-pi       feat(media): add read_media tool for audio/video analysis
-2026-12-18  BopoMola            fix(core): limit memory-first guarantees in the specs; iso
-2026-12-18  BopoMola            perf(core): speed first maps every large bundled file
-2026-12-18  BopoMola            ci(linux): use the one Fedora mirror mirror.twds.com.tw in
-2026-12-18  BopoMola            ci(linux): pin Fedora mirrors in repo-verify's container i
+2026-12-18  BopoMola            fix(windows-tip): route Caps Lock for K+1 after reap_pendi
 ```
 <!-- NOW:END -->
 
