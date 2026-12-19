@@ -47,10 +47,10 @@ enough to open a new repo.
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 531 | `v2.13.2` | 12.6k | today |
 | **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 353 | `v1.2.2` | 4.2k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 88 | `—` | — | 25d ago |
-| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.1` | 920 | 3d ago |
+| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.1` | 920 | 4d ago |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 113 | 3mo ago |
 | **[lorenzini](https://github.com/Nanako0129/lorenzini)** | PR-reviewer gates that decide whether a verdict means pass | ★ 17 | `v0.2.5` | — | 13d ago |
-| **[calico-claude](https://github.com/Nanako0129/calico-claude)** | Display-patched Claude Code builds with a verified supply chain | ★ 15 | `v2.1.337-win32-x64` | 740 | 7d ago |
+| **[calico-claude](https://github.com/Nanako0129/calico-claude)** | Display-patched Claude Code builds with a verified supply chain | ★ 15 | `v2.1.337-win32-x64` | 741 | 7d ago |
 | **[stingray](https://github.com/Nanako0129/stingray)** | Stop hook that catches the turn that ends half-done | ★ 12 | `v0.3.9` | — | 21d ago |
 | **[computer-use-fast](https://github.com/Nanako0129/computer-use-fast)** | macOS GUI tasks for coding agents in one or two turns | ★ 9 | `—` | — | 2mo ago |
 | **[NyanCogs](https://github.com/Nanako0129/NyanCogs)** | Cogs for Red Discord Bot | ★ 7 | `—` | — | 4d ago |
@@ -92,11 +92,11 @@ last 7 days · 18.4B tokens · 65,935 messages
 
 <!-- NOW:START -->
 ```console
+2026-12-19  BopoMola            docs(spec): name the predictionModel preference in the mod
+2026-12-19  BopoMola            docs: say the row dump and contributor credit match the ne
+2026-12-19  BopoMola            fix(macos): leave the prediction row unordered by the smal
 2026-12-19  BopoMola            tools(bench, kpi): name the decoder-replay speed tables as
 2026-12-19  BopoMola            docs(release): drop the old per-key timing from /how, scop
-2026-12-19  BopoMola            docs(release): v1.3.0 review fixes for licenses, old-metho
-2026-12-19  BopoMola            docs(release): v1.3.0 memory from the real app, latency re
-2026-12-19  BopoMola            release(v1.3.0): benchmarks, holdout, release notes and we
 ```
 <!-- NOW:END -->
 
