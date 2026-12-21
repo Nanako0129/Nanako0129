@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 42 sources (git), 6,582 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 109d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 42 sources (git), 6,584 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 109d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -41,11 +41,11 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4123 | `v0.14.0` | — | 13d ago |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4124 | `v0.14.0` | — | 13d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 723 | `v1.8.0` | — | today |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 561 | `v0.22.0` | — | 2d ago |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 533 | `v2.13.2` | 12.6k | today |
-| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 358 | `v1.3.0` | 4.5k | today |
+| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 359 | `v1.3.0` | 4.6k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 88 | `—` | — | 27d ago |
 | **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v1.6.1` | 927 | 5d ago |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 113 | 3mo ago |
@@ -75,11 +75,11 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 15.5B tokens · 51,968 messages
+last 7 days · 15.8B tokens · 53,175 messages
 
-  claude-opus-5-5     ████████████████░░░░░░  70.7%    10979M
-  gemini-4-neon       █████░░░░░░░░░░░░░░░░░  21.0%     3266M
-  gemini-4-helium     ░░░░░░░░░░░░░░░░░░░░░░   2.0%      313M
+  claude-opus-5-5     ███████████████░░░░░░░  69.7%    10979M
+  gemini-4-neon       █████░░░░░░░░░░░░░░░░░  21.7%     3414M
+  gemini-4-helium     ░░░░░░░░░░░░░░░░░░░░░░   2.1%      327M
   deepseek-v4.1-flas  ░░░░░░░░░░░░░░░░░░░░░░   1.9%      293M
   gemini-4-hydrogen   ░░░░░░░░░░░░░░░░░░░░░░   1.7%      261M
   gemini-4-hydrogen-  ░░░░░░░░░░░░░░░░░░░░░░   1.1%      171M
@@ -92,11 +92,11 @@ last 7 days · 15.5B tokens · 51,968 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-20  BopoMola            chore(tip): merge origin/main (PR #522) and resolve !open 
-2026-12-20  BopoMola            docs(tip): document observed IMM32/CUAS Ctrl+A limitation 
-2026-12-08  shanjie-userscript  feat(threads): expand composing Tab guard to Facebook, Mes
-2026-11-28  homebrew-tap        chore(cask): migrate shanjie cask to bopomola with cask_re
-2026-11-09  shanjie-userscript  docs(readme): link the Greasy Fork listing of the Threads 
+2026-12-21  BopoMola            docs(site): note full-width Shift+Space preconditions and 
+2026-12-21  BopoMola            docs(site): qualify Windows half-width punctuation wording
+2026-12-21  BopoMola            fix(release): address v1.3.1 release PR review findings F1
+2026-12-21  BopoMola            chore(release): add v1.3.1 release notes, benchmarks, KPIs
+2026-12-21  BopoMola            chore(bench): add v1.3.1 entry to VERSIONS2
 ```
 <!-- NOW:END -->
 
@@ -177,4 +177,4 @@ me in English.
 ~ ❯ exit
 ```
 
-<sub>This page rebuilds itself every six hours · last sync: 2026-12-20 · <a href="https://github.com/Nanako0129/Nanako0129/blob/main/scripts/update_readme.py">how</a></sub>
+<sub>This page rebuilds itself every six hours · last sync: 2026-12-21 · <a href="https://github.com/Nanako0129/Nanako0129/blob/main/scripts/update_readme.py">how</a></sub>
