@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 43 sources (git), 6,601 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 111d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 43 sources (git), 6,603 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 111d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -41,7 +41,7 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4132 | `v0.14.0` | — | 15d ago |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4134 | `v0.14.0` | — | 15d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 723 | `v1.8.0` | — | 1d ago |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.22.0` | — | today |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 536 | `v2.13.2` | 12.7k | today |
@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 16.9B tokens · 57,541 messages
+last 7 days · 15.4B tokens · 53,396 messages
 
-  claude-opus-5-5     ██████████████░░░░░░░░  65.1%    10982M
-  gemini-4-neon       ████░░░░░░░░░░░░░░░░░░  19.2%     3235M
-  claude-opus-5-6     █░░░░░░░░░░░░░░░░░░░░░   6.1%     1022M
-  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   3.3%      550M
-  deepseek-v4.1-flas  ░░░░░░░░░░░░░░░░░░░░░░   1.7%      293M
-  gemini-4-hydrogen   ░░░░░░░░░░░░░░░░░░░░░░   1.5%      261M
+  claude-opus-5-5     ████████████░░░░░░░░░░  55.3%     8515M
+  gemini-4-neon       ████░░░░░░░░░░░░░░░░░░  20.2%     3108M
+  claude-opus-5-6     ███░░░░░░░░░░░░░░░░░░░  13.7%     2110M
+  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   4.2%      651M
+  deepseek-v4.1-flas  ░░░░░░░░░░░░░░░░░░░░░░   1.9%      293M
+  gemini-4-hydrogen   ░░░░░░░░░░░░░░░░░░░░░░   1.7%      261M
 ```
 <!-- USAGE:END -->
 
@@ -92,11 +92,11 @@ last 7 days · 16.9B tokens · 57,541 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-22  tokscale-core       fix(scan): load the whole namespace when a source was dele
-2026-12-22  tokscale-core       fix(scan): drop a deleted source's cache entry when its pa
-2026-12-22  tokscale-core       fix(scan): keep a deletion pending until its cache entry i
-2026-12-22  tokscale-core       fix(scan): prune deleted sources while the rest is held
-2026-12-22  tokscale-core       fix(scan): trust shard stamps only on local APFS, and expi
+2026-12-22  tokscale-core       fix(scan): do not take an unreadable folder for deleted so
+2026-12-22  tokscale-core       fix(cache): count what was read when only a sidecar fails
+2026-12-22  tokscale-core       fix(remote): send the usage report although a source was u
+2026-12-22  tokscale-core       fix(cache): report unreadable sources without restoring di
+2026-12-22  tokscale-core       fix(cache): keep a source's usage when it cannot be read
 ```
 <!-- NOW:END -->
 
