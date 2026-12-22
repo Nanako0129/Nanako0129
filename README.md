@@ -92,10 +92,10 @@ last 7 days · 15.0B tokens · 49,106 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-21  BopoMola            test(core): drop DigitWords handles before removing temp d
-2026-12-21  BopoMola            fix(linux): prime runuser PAM state before snap-before in 
-2026-12-21  BopoMola            fix(site): fix iOS WebKit mobile drawer tap navigation and
-2026-12-21  BopoMola            fix(linux): set DisableSandbox on ALARM Docker, align Arch
+2026-12-22  BopoMola            docs(contributing): prohibit AI co-author trailers and syn
+2026-12-22  BopoMola            fix(site): detach _headers Cache-Control for woff fonts an
+2026-12-21  BopoMola            fix(macos): clear stale spacingPrev when opening S0 symbol
+2026-12-21  BopoMola            test(linux): add SymbolMenu=0 regression and hot-reload E2
 2026-12-14  syrtis              docs(vendor): align resolver contract v7 note with syrtis-
 ```
 <!-- NOW:END -->
@@ -177,4 +177,4 @@ me in English.
 ~ ❯ exit
 ```
 
-<sub>This page rebuilds itself every six hours · last sync: 2026-12-21 · <a href="https://github.com/Nanako0129/Nanako0129/blob/main/scripts/update_readme.py">how</a></sub>
+<sub>This page rebuilds itself every six hours · last sync: 2026-12-22 · <a href="https://github.com/Nanako0129/Nanako0129/blob/main/scripts/update_readme.py">how</a></sub>
