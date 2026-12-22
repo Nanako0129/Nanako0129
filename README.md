@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 43 sources (git), 6,598 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 110d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 43 sources (git), 6,598 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 111d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -41,7 +41,7 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4130 | `v0.14.0` | — | 14d ago |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4130 | `v0.14.0` | — | 15d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 723 | `v1.8.0` | — | today |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 561 | `v0.22.0` | — | today |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 534 | `v2.13.2` | 12.6k | today |
@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 15.1B tokens · 49,983 messages
+last 7 days · 16.0B tokens · 53,659 messages
 
-  claude-opus-5-5     ████████████████░░░░░░  72.5%    10982M
-  gemini-4-neon       ████░░░░░░░░░░░░░░░░░░  18.1%     2746M
-  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   3.0%      461M
-  deepseek-v4.1-flas  ░░░░░░░░░░░░░░░░░░░░░░   1.9%      293M
-  gemini-4-hydrogen   ░░░░░░░░░░░░░░░░░░░░░░   1.7%      261M
-  gemini-helium       ░░░░░░░░░░░░░░░░░░░░░░   0.6%       87M
+  claude-opus-5-5     ███████████████░░░░░░░  68.8%    10982M
+  gemini-4-neon       ████░░░░░░░░░░░░░░░░░░  19.0%     3035M
+  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   3.2%      509M
+  claude-opus-5-6     █░░░░░░░░░░░░░░░░░░░░░   3.0%      480M
+  deepseek-v4.1-flas  ░░░░░░░░░░░░░░░░░░░░░░   1.8%      293M
+  gemini-4-hydrogen   ░░░░░░░░░░░░░░░░░░░░░░   1.6%      261M
 ```
 <!-- USAGE:END -->
 
@@ -92,11 +92,11 @@ last 7 days · 15.1B tokens · 49,983 messages
 
 <!-- NOW:START -->
 ```console
+2026-12-22  prismantis-pi       fix(patch): repair large-block buttons, cache tool frames,
+2026-12-22  prismantis-pi       fix(update): keep a pi that is newer than the latest patch
+2026-12-22  prismantis-pi       fix(media): keep the TUI responsive during ffmpeg and reje
+2026-12-22  prismantis-pi       fix(copy): do not wait for the clipboard owner process on 
 2026-12-22  prismantis-pi       fix(patch): port pi.patch to upstream pi 1.11.0
-2026-12-22  codenv-notarize     test(signing): stop the fake notary status from colliding 
-2026-12-22  codenv-notarize     fix(signing): restore the executable bit on scripts
-2026-12-22  coralline           docs(subagent): say the version tests ran on macOS only
-2026-12-22  coralline           test(configure): compare the untouched settings file byte 
 ```
 <!-- NOW:END -->
 
@@ -113,7 +113,7 @@ last 7 days · 15.1B tokens · 49,983 messages
 The same discipline, off the clock — everything below runs at home:
 
 ```console
-Proxmox VE      110d uptime · every service in Compose, every service healthchecked
+Proxmox VE      111d uptime · every service in Compose, every service healthchecked
 Zero trust      Cloudflare Tunnel + Access · 6 tunnels · 21 ZTNA apps · 0 inbound ports
 Home Assistant  140 integrations · 409 entities · 56 devices · one Lovelace panel
 Self-hosted     Immich · Nextcloud AIO · LiteLLM · Open-WebUI · n8n · TrueNAS
