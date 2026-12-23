@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 43 sources (git), 6,610 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 111d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 43 sources (git), 6,610 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 112d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -41,7 +41,7 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4139 | `v0.14.0` | — | 15d ago |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4139 | `v0.14.0` | — | 16d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 722 | `v1.9.0` | — | today |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.23.0` | — | today |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 536 | `v2.13.2` | 12.7k | today |
@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 16.3B tokens · 55,804 messages
+last 7 days · 17.8B tokens · 59,896 messages
 
-  claude-opus-5-5     ███████████░░░░░░░░░░░  52.1%     8515M
-  gemini-4-neon       ████░░░░░░░░░░░░░░░░░░  19.7%     3223M
-  claude-opus-5-6     ████░░░░░░░░░░░░░░░░░░  17.7%     2890M
-  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   4.1%      671M
-  deepseek-v4.1-flas  ░░░░░░░░░░░░░░░░░░░░░░   1.8%      293M
-  gemini-4-hydrogen   ░░░░░░░░░░░░░░░░░░░░░░   1.6%      261M
+  claude-opus-5-5     ███████████░░░░░░░░░░░  47.9%     8515M
+  claude-opus-5-6     █████░░░░░░░░░░░░░░░░░  22.1%     3929M
+  gemini-4-neon       ████░░░░░░░░░░░░░░░░░░  19.2%     3414M
+  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   3.9%      696M
+  claude-sonnet-5-6   ░░░░░░░░░░░░░░░░░░░░░░   1.9%      332M
+  deepseek-v4.1-flas  ░░░░░░░░░░░░░░░░░░░░░░   1.7%      293M
 ```
 <!-- USAGE:END -->
 
@@ -96,7 +96,7 @@ last 7 days · 16.3B tokens · 55,804 messages
 2026-12-23  pilotfish           chore(release): bump VERSION, template stamp, and CHANGELO
 2026-12-23  codenv-notarize     fix(verify): check every Mach-O's entitlements and archite
 2026-12-23  pilotfish           fix(install): reject symlinks in agents backup and tighten
-2026-12-23  syrtis              docs(vendor): say when a leftover temporary file is remove
+2026-12-23  syrtis              ci(windows): save Rust caches only from main and test the 
 ```
 <!-- NOW:END -->
 
@@ -113,7 +113,7 @@ last 7 days · 16.3B tokens · 55,804 messages
 The same discipline, off the clock — everything below runs at home:
 
 ```console
-Proxmox VE      111d uptime · every service in Compose, every service healthchecked
+Proxmox VE      112d uptime · every service in Compose, every service healthchecked
 Zero trust      Cloudflare Tunnel + Access · 6 tunnels · 21 ZTNA apps · 0 inbound ports
 Home Assistant  140 integrations · 409 entities · 56 devices · one Lovelace panel
 Self-hosted     Immich · Nextcloud AIO · LiteLLM · Open-WebUI · n8n · TrueNAS
