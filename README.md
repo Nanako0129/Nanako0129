@@ -92,11 +92,11 @@ last 7 days · 16.1B tokens · 55,414 messages
 
 <!-- NOW:START -->
 ```console
+2026-12-24  BopoMola            ci(macos): route same-repo pull_request swift job to MACOS
 2026-12-24  BopoMola            chore(release): appcast for v1.3.2
 2026-12-24  syrtis              chore(engine): advance both apps to tokscale-core d8892692
 2026-12-24  BopoMola            ci(release): skip AUR push cleanly when AUR_SSH_KEY is uns
 2026-12-24  syrtis              fix(windows): quit ends the process after Settings and the
-2026-12-24  Syrtis-Agent        chore(engine): advance tokscale-core pin to d8892692 (an e
 ```
 <!-- NOW:END -->
 
