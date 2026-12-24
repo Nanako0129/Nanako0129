@@ -43,8 +43,8 @@ enough to open a new repo.
 | :-- | :-- | --: | :-- | --: | :-- |
 | **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4142 | `v0.14.0` | — | 16d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 722 | `v1.9.0` | — | today |
-| **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.23.0` | — | today |
-| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 537 | `v3.0.0` | 12.7k | today |
+| **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.23.0` | — | 1d ago |
+| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 537 | `v3.0.0` | 12.8k | today |
 | **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 368 | `v1.3.1` | 5.1k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 88 | `—` | — | 1mo ago |
 | **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v3.0.0` | 941 | today |
@@ -92,11 +92,11 @@ last 7 days · 15.0B tokens · 52,015 messages
 
 <!-- NOW:START -->
 ```console
+2026-12-24  BopoMola            test(macos): keep stdout/stderr checks and skip unified lo
 2026-12-23  syrtis              test(claude): bound the wait in the redirect test
 2026-12-23  Syrtis-Windows      chore(release): Scoop manifest for v3.0.0
 2026-12-23  syrtis              ci: let the maintainer's Mac build main and releases when 
 2026-12-23  BopoMola            ci: add vars.MACOS_TRUSTED_RUNNER switch for main CI and r
-2026-12-23  syrtis              ci: keep signing and the Swift cross-check off the scarce 
 ```
 <!-- NOW:END -->
 
