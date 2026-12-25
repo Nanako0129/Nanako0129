@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 43 sources (git), 6,621 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 113d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 43 sources (git), 6,622 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 114d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -41,11 +41,11 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4149 | `v0.14.0` | — | 17d ago |
-| **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 722 | `v1.9.0` | — | 1d ago |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4151 | `v0.14.0` | — | 18d ago |
+| **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 721 | `v1.9.0` | — | 2d ago |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.23.0` | — | 2d ago |
-| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 537 | `v3.1.0` | 12.9k | today |
-| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 368 | `v1.3.2` | 5.2k | today |
+| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 539 | `v3.1.0` | 13.0k | today |
+| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 367 | `v1.3.2` | 5.3k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 88 | `—` | — | 1mo ago |
 | **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v3.0.0` | 941 | 1d ago |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 116 | 3d ago |
@@ -54,7 +54,7 @@ enough to open a new repo.
 | **[stingray](https://github.com/Nanako0129/stingray)** | Stop hook that catches the turn that ends half-done | ★ 13 | `v0.4.0` | — | 2d ago |
 | **[computer-use-fast](https://github.com/Nanako0129/computer-use-fast)** | macOS GUI tasks for coding agents in one or two turns | ★ 9 | `—` | — | 4d ago |
 | **[NyanCogs](https://github.com/Nanako0129/NyanCogs)** | Cogs for Red Discord Bot | ★ 7 | `—` | — | 4d ago |
-| **[nacre](https://github.com/Nanako0129/nacre)** | LuCI theme for OpenWrt in coralline's palette | ★ 6 | `v0.2.1` | 33 | 4d ago |
+| **[nacre](https://github.com/Nanako0129/nacre)** | LuCI theme for OpenWrt in coralline's palette | ★ 5 | `v0.2.1` | 33 | 4d ago |
 | **[postmortem-prose](https://github.com/Nanako0129/postmortem-prose)** | zh-TW tech longform in a postmortem voice | ★ 4 | `—` | — | 4d ago |
 | **[tokscale-core](https://github.com/Nanako0129/tokscale-core)** | Rust session-parsing engine behind Syrtis | ★ 4 | `—` | — | today |
 | **[syrtis-film](https://github.com/Nanako0129/syrtis-film)** | Syrtis intro film, every frame generated in code | ★ 3 | `—` | — | 4d ago |
@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 16.6B tokens · 59,893 messages
+last 7 days · 19.3B tokens · 68,190 messages
 
-  claude-opus-5-6     ████████████░░░░░░░░░░  56.3%     9348M
-  gemini-4-neon       ██████░░░░░░░░░░░░░░░░  26.8%     4450M
-  claude-opus-5-5     █░░░░░░░░░░░░░░░░░░░░░   6.4%     1058M
-  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   5.4%      896M
-  claude-sonnet-5-6   ░░░░░░░░░░░░░░░░░░░░░░   2.0%      337M
-  gemini-4-carbon-ul  ░░░░░░░░░░░░░░░░░░░░░░   1.3%      221M
+  claude-opus-5-6     █████████████░░░░░░░░░  60.8%    11719M
+  gemini-4-neon       █████░░░░░░░░░░░░░░░░░  24.0%     4621M
+  claude-opus-5-5     █░░░░░░░░░░░░░░░░░░░░░   5.5%     1058M
+  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   4.7%      913M
+  claude-sonnet-5-6   ░░░░░░░░░░░░░░░░░░░░░░   1.8%      340M
+  gemini-4-carbon-ul  ░░░░░░░░░░░░░░░░░░░░░░   1.3%      246M
 ```
 <!-- USAGE:END -->
 
@@ -92,11 +92,11 @@ last 7 days · 16.6B tokens · 59,893 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-25  BopoMola            test(ci): forbid cache input and match setup-java case-ins
-2026-12-25  BopoMola            ci: add trusted Linux runner routing catalog and per-leg r
-2026-12-25  BopoMola            ci(windows): migrate pinned JDK 21.0.7 to Microsoft Build 
-2026-12-24  syrtis              docs(architecture): state that both scopes must resolve be
-2026-12-24  syrtis              fix(antigravity): keep pace when agy renews its token duri
+2026-12-25  BopoMola            Revert "test(ci): see a direct read beside a size in Power
+2026-12-25  BopoMola            docs(site): list the sentences that name a recorded versio
+2026-12-25  syrtis              ci(windows): run the signing self-test before the JDK prob
+2026-12-25  syrtis              fix(release): pin the signing JDK by hash instead of the A
+2026-12-25  prismantis-pi       fix(diagrams): give each diagram kind its own statements w
 ```
 <!-- NOW:END -->
 
@@ -113,7 +113,7 @@ last 7 days · 16.6B tokens · 59,893 messages
 The same discipline, off the clock — everything below runs at home:
 
 ```console
-Proxmox VE      113d uptime · every service in Compose, every service healthchecked
+Proxmox VE      114d uptime · every service in Compose, every service healthchecked
 Zero trust      Cloudflare Tunnel + Access · 6 tunnels · 21 ZTNA apps · 0 inbound ports
 Home Assistant  140 integrations · 409 entities · 56 devices · one Lovelace panel
 Self-hosted     Immich · Nextcloud AIO · LiteLLM · Open-WebUI · n8n · TrueNAS
