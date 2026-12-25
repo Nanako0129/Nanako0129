@@ -92,11 +92,11 @@ last 7 days · 20.4B tokens · 71,025 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-25  BopoMola            test(macos): guard what the shipped updater enforces
+2026-12-25  BopoMola            docs(spec): the copies a clear left may still be replaced 
+2026-12-25  BopoMola            docs(spec): say that a clear left unfinished is not taken 
+2026-12-25  BopoMola            test(linux): a Flatpak marker that is a dangling link stil
 2026-12-25  syrtis              fix(antigravity): keep the change to the Mac and tighten i
 2026-12-25  syrtis              fix(antigravity): hand the current account over before the
-2026-12-25  syrtis              ci(windows): run the signing self-test before the JDK prob
-2026-12-25  syrtis              fix(release): pin the signing JDK by hash instead of the A
 ```
 <!-- NOW:END -->
 
