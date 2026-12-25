@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 43 sources (git), 6,619 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 113d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 43 sources (git), 6,621 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 113d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -41,9 +41,9 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4147 | `v0.14.0` | — | 17d ago |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4149 | `v0.14.0` | — | 17d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 722 | `v1.9.0` | — | 1d ago |
-| **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.23.0` | — | 1d ago |
+| **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.23.0` | — | 2d ago |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 537 | `v3.1.0` | 12.9k | today |
 | **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 368 | `v1.3.2` | 5.2k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 88 | `—` | — | 1mo ago |
@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 14.5B tokens · 51,589 messages
+last 7 days · 16.6B tokens · 59,893 messages
 
-  claude-opus-5-6     ████████████░░░░░░░░░░  52.7%     7644M
-  gemini-4-neon       ███████░░░░░░░░░░░░░░░  29.6%     4298M
-  claude-opus-5-5     ██░░░░░░░░░░░░░░░░░░░░   7.3%     1058M
-  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   6.1%      887M
-  claude-sonnet-5-6   █░░░░░░░░░░░░░░░░░░░░░   2.3%      337M
-  gemini-helium       ░░░░░░░░░░░░░░░░░░░░░░   0.6%       87M
+  claude-opus-5-6     ████████████░░░░░░░░░░  56.3%     9348M
+  gemini-4-neon       ██████░░░░░░░░░░░░░░░░  26.8%     4450M
+  claude-opus-5-5     █░░░░░░░░░░░░░░░░░░░░░   6.4%     1058M
+  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   5.4%      896M
+  claude-sonnet-5-6   ░░░░░░░░░░░░░░░░░░░░░░   2.0%      337M
+  gemini-4-carbon-ul  ░░░░░░░░░░░░░░░░░░░░░░   1.3%      221M
 ```
 <!-- USAGE:END -->
 
@@ -92,11 +92,11 @@ last 7 days · 14.5B tokens · 51,589 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-24  BopoMola            ci(macos): route same-repo pull_request swift job to MACOS
-2026-12-24  BopoMola            chore(release): appcast for v1.3.2
-2026-12-24  syrtis              chore(engine): advance both apps to tokscale-core d8892692
-2026-12-24  BopoMola            ci(release): skip AUR push cleanly when AUR_SSH_KEY is uns
-2026-12-24  syrtis              fix(windows): quit ends the process after Settings and the
+2026-12-25  BopoMola            test(ci): forbid cache input and match setup-java case-ins
+2026-12-25  BopoMola            ci: add trusted Linux runner routing catalog and per-leg r
+2026-12-25  BopoMola            ci(windows): migrate pinned JDK 21.0.7 to Microsoft Build 
+2026-12-24  syrtis              docs(architecture): state that both scopes must resolve be
+2026-12-24  syrtis              fix(antigravity): keep pace when agy renews its token duri
 ```
 <!-- NOW:END -->
 
