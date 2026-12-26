@@ -44,7 +44,7 @@ enough to open a new repo.
 | **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4153 | `v0.14.0` | — | 19d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 721 | `v1.9.0` | — | 3d ago |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.23.0` | — | 3d ago |
-| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 549 | `v3.1.1` | 13.2k | today |
+| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 549 | `v3.1.2` | 13.2k | today |
 | **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 369 | `v1.3.2` | 5.5k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 88 | `—` | — | 1mo ago |
 | **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v3.0.0` | 941 | 3d ago |
@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 23.4B tokens · 79,417 messages
+last 7 days · 23.5B tokens · 79,324 messages
 
-  claude-opus-5-6     ███████████████░░░░░░░  67.7%    15834M
-  gemini-4-neon       █████░░░░░░░░░░░░░░░░░  21.6%     5056M
-  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   4.7%     1103M
-  gemini-4-carbon-ul  ░░░░░░░░░░░░░░░░░░░░░░   1.9%      446M
-  claude-sonnet-5-6   ░░░░░░░░░░░░░░░░░░░░░░   1.5%      340M
-  claude-opus-5-5     ░░░░░░░░░░░░░░░░░░░░░░   1.2%      271M
+  claude-opus-5-6     ████████████████░░░░░░  70.5%    16560M
+  gemini-4-neon       █████░░░░░░░░░░░░░░░░░  20.5%     4809M
+  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   3.8%      891M
+  gemini-4-carbon-ul  ░░░░░░░░░░░░░░░░░░░░░░   2.0%      478M
+  claude-sonnet-5-6   ░░░░░░░░░░░░░░░░░░░░░░   1.6%      365M
+  gemini-helium       ░░░░░░░░░░░░░░░░░░░░░░   0.4%       88M
 ```
 <!-- USAGE:END -->
 
@@ -92,11 +92,11 @@ last 7 days · 23.4B tokens · 79,417 messages
 
 <!-- NOW:START -->
 ```console
+2026-12-26  syrtis              docs(antigravity): describe the quota route for every agy 
 2026-12-26  BopoMola            eval: add reported typo for zai-fa-xiang (row 217)
 2026-12-26  BopoMola            eval: add reported typos for jin, zuo, and wei (rows 214-2
+2026-12-26  syrtis              feat(antigravity): ask agy for the quota with `agy usage -
 2026-12-26  syrtis              chore(release): prepare Syrtis 3.1.2
-2026-12-26  BopoMola            eval: add reported typo for tian-hou after digits (row 213
-2026-12-26  BopoMola            test(pinyin): a failed comparison of the cuts names no let
 ```
 <!-- NOW:END -->
 
