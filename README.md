@@ -47,7 +47,7 @@ enough to open a new repo.
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 549 | `v3.1.2` | 13.2k | today |
 | **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 369 | `v1.3.2` | 5.5k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 88 | `—` | — | 1mo ago |
-| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v3.0.0` | 941 | 3d ago |
+| **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v3.0.0` | 944 | 3d ago |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 117 | 5d ago |
 | **[lorenzini](https://github.com/Nanako0129/lorenzini)** | PR-reviewer gates that decide whether a verdict means pass | ★ 17 | `v0.2.5` | — | 6d ago |
 | **[calico-claude](https://github.com/Nanako0129/calico-claude)** | Display-patched Claude Code builds with a verified supply chain | ★ 15 | `v2.1.337-win32-x64` | 742 | 5d ago |
@@ -92,11 +92,11 @@ last 7 days · 23.5B tokens · 79,324 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-26  syrtis              docs(antigravity): describe the quota route for every agy 
-2026-12-26  BopoMola            eval: add reported typo for zai-fa-xiang (row 217)
-2026-12-26  BopoMola            eval: add reported typos for jin, zuo, and wei (rows 214-2
-2026-12-26  syrtis              feat(antigravity): ask agy for the quota with `agy usage -
-2026-12-26  syrtis              chore(release): prepare Syrtis 3.1.2
+2026-12-26  BopoMola            fix(site): order the versions by number, not by the names 
+2026-12-26  BopoMola            fix(site): the homepage says so when a result is missing, 
+2026-12-26  BopoMola            feat(site): rebuild the homepage as a proof sheet the visi
+2026-12-26  syrtis              fix(antigravity): ask for agy where nothing of Antigravity
+2026-12-26  syrtis              fix(windows): translate the quota card's line about agy
 ```
 <!-- NOW:END -->
 
