@@ -42,9 +42,9 @@ enough to open a new repo.
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
 | **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4151 | `v0.14.0` | — | 18d ago |
-| **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 721 | `v1.9.0` | — | 2d ago |
+| **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 721 | `v1.9.0` | — | 3d ago |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.23.0` | — | 3d ago |
-| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 539 | `v3.1.1` | 13.0k | today |
+| **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 539 | `v3.1.1` | 13.1k | today |
 | **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 368 | `v1.3.2` | 5.4k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 88 | `—` | — | 1mo ago |
 | **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v3.0.0` | 941 | 2d ago |
@@ -92,9 +92,9 @@ last 7 days · 21.4B tokens · 73,040 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-26  BopoMola            docs(bench): update cross-IME comparison columns to BopoMo
-2026-12-26  BopoMola            docs: suggest vChewing 5.2.3 or later, not 5.2.3 itself
-2026-12-26  BopoMola            docs(bench): add vChewing 5.2.3, alone and with the dictio
+2026-12-26  BopoMola            feat(tools): support SJLM0002 and input provenance in vang
+2026-12-26  BopoMola            Merge main into the words the user adds
+2026-12-26  BopoMola            test(linux): wait until the engine stands still before typ
 2026-12-25  syrtis              fix(antigravity): keep the change to the Mac and tighten i
 2026-12-25  syrtis              fix(antigravity): hand the current account over before the
 ```
