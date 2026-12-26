@@ -92,9 +92,9 @@ last 7 days · 20.2B tokens · 70,177 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-25  BopoMola            docs(spec): the copies a clear left may still be replaced 
-2026-12-25  BopoMola            docs(spec): say that a clear left unfinished is not taken 
-2026-12-25  BopoMola            test(linux): a Flatpak marker that is a dangling link stil
+2026-12-25  BopoMola            fix(ci): check new Linux data against the main a pull requ
+2026-12-25  BopoMola            fix(ci): compare a pull request with the main it was merge
+2026-12-25  BopoMola            test(linux): skip the ended peer test where no socket fits
 2026-12-25  syrtis              fix(antigravity): keep the change to the Mac and tighten i
 2026-12-25  syrtis              fix(antigravity): hand the current account over before the
 ```
@@ -177,4 +177,4 @@ me in English.
 ~ ❯ exit
 ```
 
-<sub>This page rebuilds itself every six hours · last sync: 2026-12-25 · <a href="https://github.com/Nanako0129/Nanako0129/blob/main/scripts/update_readme.py">how</a></sub>
+<sub>This page rebuilds itself every six hours · last sync: 2026-12-26 · <a href="https://github.com/Nanako0129/Nanako0129/blob/main/scripts/update_readme.py">how</a></sub>
