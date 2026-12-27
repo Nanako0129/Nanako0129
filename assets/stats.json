@@ -1,7 +1,7 @@
 {
  "projects": {
   "BopoMola": {
-   "downloads": 5551,
+   "downloads": 5582,
    "latest": "v1.3.2",
    "stars": 369
   },
@@ -11,19 +11,19 @@
    "stars": 7
   },
   "SocksBypass": {
-   "downloads": 0,
-   "latest": "—",
-   "stars": 88
+   "downloads": 194,
+   "latest": "v0.1.0",
+   "stars": 89
   },
   "Syrtis": {
-   "downloads": 13246,
+   "downloads": 13286,
    "latest": "v3.1.2",
-   "stars": 550
+   "stars": 551
   },
   "Syrtis-Windows": {
    "downloads": 944,
    "latest": "v3.0.0",
-   "stars": 47
+   "stars": 48
   },
   "calico-claude": {
    "downloads": 742,
@@ -63,7 +63,7 @@
   "pilotfish-grok": {
    "downloads": 0,
    "latest": "v1.0.6",
-   "stars": 1
+   "stars": 2
   },
   "postmortem-prose": {
    "downloads": 0,
@@ -71,14 +71,14 @@
    "stars": 4
   },
   "remora-cc": {
-   "downloads": 117,
+   "downloads": 118,
    "latest": "v0.1.23",
-   "stars": 26
+   "stars": 27
   },
   "sepia": {
    "downloads": 0,
    "latest": "v0.14.0",
-   "stars": 4154
+   "stars": 4155
   },
   "stingray": {
    "downloads": 0,
@@ -97,6 +97,6 @@
   }
  },
  "repos": 43,
- "stars": 6639,
+ "stars": 6646,
  "updated": "2026-12-27"
 }
