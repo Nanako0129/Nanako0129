@@ -7,7 +7,7 @@
 -->
 
 <!-- NEOFETCH:START -->
-<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 43 sources (git), 6,639 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 115d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
+<p align="center"><img src="assets/neofetch.svg" alt="nanako@taiwan · Name: Nanako, or Nyanako · Pronouns: she / her · OS: macOS 27.2.1 arm64 · Host: MacBook Pro (M6, 2026), 32GB / 1TB · Kernel: SRE, platform &amp; DevSecOps · Uptime: 27 years · Install Date: 2018-11-04 (github.com) · Packages: 43 sources (git), 6,639 stars · Shell: zsh + powerlevel10k · DE: coralline (Claude Code statusline) · Homelab: Proxmox, 116d up, 0 open ports · CPU: Rust, Swift, Python, Ansible, K8s · Locale: zh_TW.UTF-8 (English via translator) · Now: no roadmap. What I ship, I maintain." width="100%"></p>
 <!-- NEOFETCH:END -->
 
 ```console
@@ -41,11 +41,11 @@ enough to open a new repo.
 <!-- PROJECTS:START -->
 | Project | What it is | Stars | Latest | Downloads | Updated |
 | :-- | :-- | --: | :-- | --: | :-- |
-| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4154 | `v0.14.0` | — | 19d ago |
+| **[sepia](https://github.com/Nanako0129/sepia)** | De-AI writing skill for coding agents | ★ 4154 | `v0.14.0` | — | 20d ago |
 | **[pilotfish](https://github.com/Nanako0129/pilotfish)** | Multi-model orchestration for Claude Code | ★ 721 | `v1.9.0` | — | 4d ago |
 | **[coralline](https://github.com/Nanako0129/coralline)** | Powerlevel10k-inspired statusline for Claude Code | ★ 560 | `v0.23.0` | — | 4d ago |
 | **[Syrtis](https://github.com/Nanako0129/Syrtis)** | Native macOS menu-bar monitor for AI token usage | ★ 550 | `v3.1.2` | 13.2k | today |
-| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 369 | `v1.3.2` | 5.5k | today |
+| **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 369 | `v1.3.2` | 5.6k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 88 | `—` | — | 1mo ago |
 | **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 47 | `v3.0.0` | 944 | 3d ago |
 | **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 26 | `v0.1.23` | 117 | 5d ago |
@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 24.9B tokens · 83,442 messages
+last 7 days · 25.8B tokens · 86,888 messages
 
-  claude-opus-5-6     ███████████████░░░░░░░  69.7%    17325M
-  gemini-4-neon       █████░░░░░░░░░░░░░░░░░  21.4%     5318M
-  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   3.6%      905M
-  gemini-4-carbon-ul  ░░░░░░░░░░░░░░░░░░░░░░   2.2%      550M
-  claude-sonnet-5-6   ░░░░░░░░░░░░░░░░░░░░░░   1.5%      365M
-  gemini-helium       ░░░░░░░░░░░░░░░░░░░░░░   0.4%       88M
+  claude-opus-5-6     ███████████████░░░░░░░  67.9%    17513M
+  gemini-4-neon       █████░░░░░░░░░░░░░░░░░  23.4%     6027M
+  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   3.6%      940M
+  gemini-4-carbon-ul  ░░░░░░░░░░░░░░░░░░░░░░   2.1%      553M
+  claude-sonnet-5-6   ░░░░░░░░░░░░░░░░░░░░░░   1.4%      365M
+  gemini-helium       ░░░░░░░░░░░░░░░░░░░░░░   0.3%       88M
 ```
 <!-- USAGE:END -->
 
@@ -113,7 +113,7 @@ last 7 days · 24.9B tokens · 83,442 messages
 The same discipline, off the clock — everything below runs at home:
 
 ```console
-Proxmox VE      115d uptime · every service in Compose, every service healthchecked
+Proxmox VE      116d uptime · every service in Compose, every service healthchecked
 Zero trust      Cloudflare Tunnel + Access · 6 tunnels · 21 ZTNA apps · 0 inbound ports
 Home Assistant  140 integrations · 409 entities · 56 devices · one Lovelace panel
 Self-hosted     Immich · Nextcloud AIO · LiteLLM · Open-WebUI · n8n · TrueNAS
