@@ -1,7 +1,7 @@
 {
  "projects": {
   "BopoMola": {
-   "downloads": 5600,
+   "downloads": 5603,
    "latest": "v1.3.2",
    "stars": 370
   },
@@ -16,7 +16,7 @@
    "stars": 89
   },
   "Syrtis": {
-   "downloads": 13301,
+   "downloads": 13305,
    "latest": "v3.1.2",
    "stars": 551
   },
@@ -58,7 +58,7 @@
   "pilotfish": {
    "downloads": 0,
    "latest": "v1.9.0",
-   "stars": 721
+   "stars": 722
   },
   "pilotfish-grok": {
    "downloads": 0,
@@ -73,7 +73,7 @@
   "remora-cc": {
    "downloads": 118,
    "latest": "v0.1.23",
-   "stars": 27
+   "stars": 28
   },
   "sepia": {
    "downloads": 0,
@@ -97,6 +97,6 @@
   }
  },
  "repos": 43,
- "stars": 6649,
+ "stars": 6651,
  "updated": "2026-12-28"
 }
