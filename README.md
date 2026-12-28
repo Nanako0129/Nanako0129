@@ -92,11 +92,11 @@ last 7 days · 25.5B tokens · 82,573 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-28  syrtis              chore(release): add the notes for Syrtis 3.2.0
-2026-12-28  BopoMola            eval: add reported typo for zuo-AI-de-gong-si (row 218)
-2026-12-28  BopoMola            fix(macos): harden returnTaken, levelCache, and claim hand
-2026-12-28  BopoMola            fix(macos): handle synchronous client IPC reentrancy in Se
-2026-12-28  BopoMola            chore(linux): raise the data version to 2027.01.04
+2026-12-28  BopoMola            fix(tools): check every row of the speed table and the REA
+2026-12-28  BopoMola            fix(tools): read the speed cells whole and guard the text 
+2026-12-28  BopoMola            docs(site): name the try-out models beside the button that
+2026-12-28  BopoMola            docs(site): say that the try-out page runs older, cut-down
+2026-12-28  BopoMola            fix(tools): read the last result of a version and whole RE
 ```
 <!-- NOW:END -->
 
