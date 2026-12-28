@@ -48,18 +48,18 @@ enough to open a new repo.
 | **[BopoMola](https://github.com/Nanako0129/BopoMola)** | 善解輸入法 · macOS Zhuyin input method that gets the homophone right | ★ 370 | `v1.3.2` | 5.7k | today |
 | **[SocksBypass](https://github.com/Nanako0129/SocksBypass)** | SOCKS5 proxy for iOS and Android, built to defeat tethering limits | ★ 89 | `v0.1.0` | 195 | 1mo ago |
 | **[Syrtis-Windows](https://github.com/Nanako0129/Syrtis-Windows)** | Syrtis for Windows: WinUI 3 tray app on the same Rust core | ★ 48 | `v3.0.0` | 944 | 4d ago |
-| **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 28 | `v0.1.23` | 118 | 6d ago |
+| **[remora-cc](https://github.com/Nanako0129/remora-cc)** | Session-scoped GPT-5.6 agent routing | ★ 28 | `v0.1.23` | 119 | 7d ago |
 | **[lorenzini](https://github.com/Nanako0129/lorenzini)** | PR-reviewer gates that decide whether a verdict means pass | ★ 17 | `v0.2.5` | — | 7d ago |
-| **[calico-claude](https://github.com/Nanako0129/calico-claude)** | Display-patched Claude Code builds with a verified supply chain | ★ 15 | `v2.1.337-win32-x64` | 742 | 6d ago |
-| **[stingray](https://github.com/Nanako0129/stingray)** | Stop hook that catches the turn that ends half-done | ★ 13 | `v0.4.0` | — | 5d ago |
+| **[calico-claude](https://github.com/Nanako0129/calico-claude)** | Display-patched Claude Code builds with a verified supply chain | ★ 15 | `v2.1.337-win32-x64` | 742 | 7d ago |
+| **[stingray](https://github.com/Nanako0129/stingray)** | Stop hook that catches the turn that ends half-done | ★ 13 | `v0.4.0` | — | 6d ago |
 | **[computer-use-fast](https://github.com/Nanako0129/computer-use-fast)** | macOS GUI tasks for coding agents in one or two turns | ★ 10 | `—` | — | 7d ago |
 | **[NyanCogs](https://github.com/Nanako0129/NyanCogs)** | Cogs for Red Discord Bot | ★ 7 | `—` | — | 7d ago |
 | **[nacre](https://github.com/Nanako0129/nacre)** | LuCI theme for OpenWrt in coralline's palette | ★ 5 | `v0.2.1` | 35 | 7d ago |
 | **[postmortem-prose](https://github.com/Nanako0129/postmortem-prose)** | zh-TW tech longform in a postmortem voice | ★ 4 | `—` | — | 7d ago |
-| **[tokscale-core](https://github.com/Nanako0129/tokscale-core)** | Rust session-parsing engine behind Syrtis | ★ 4 | `—` | — | 1d ago |
+| **[tokscale-core](https://github.com/Nanako0129/tokscale-core)** | Rust session-parsing engine behind Syrtis | ★ 4 | `—` | — | 2d ago |
 | **[syrtis-film](https://github.com/Nanako0129/syrtis-film)** | Syrtis intro film, every frame generated in code | ★ 3 | `—` | — | 7d ago |
 | **[limpet](https://github.com/Nanako0129/limpet)** | Menu-bar realtime one-way mirror, built on rclone | ★ 2 | `v1.0.3` | 26 | 1mo ago |
-| **[pilotfish-grok](https://github.com/Nanako0129/pilotfish-grok)** | pilotfish, native to Grok Build | ★ 2 | `v1.0.6` | — | 6d ago |
+| **[pilotfish-grok](https://github.com/Nanako0129/pilotfish-grok)** | pilotfish, native to Grok Build | ★ 2 | `v1.0.6` | — | 7d ago |
 <!-- PROJECTS:END -->
 
 ```console
@@ -92,11 +92,11 @@ last 7 days · 26.6B tokens · 88,540 messages
 
 <!-- NOW:START -->
 ```console
-2026-12-28  BopoMola            fix(tests): update digits-off fixtures for removed Ext J r
+2026-12-28  BopoMola            eval: add reported typo for zuo-AI-de-gong-si (row 218)
+2026-12-28  BopoMola            fix(macos): harden returnTaken, levelCache, and claim hand
+2026-12-28  BopoMola            fix(macos): handle synchronous client IPC reentrancy in Se
+2026-12-28  BopoMola            chore(linux): raise the data version to 2027.01.04
 2026-12-28  syrtis              fix(ios): end the Watch's brief refresh with what it found
-2026-12-28  syrtis              fix(ios): drop what a brief refresh found once a full one 
-2026-12-28  syrtis              fix(ios): let the Watch's brief refresh give way
-2026-12-28  BopoMola            fix(tests): update CI hashes and lexicon-size-sensitive te
 ```
 <!-- NOW:END -->
 

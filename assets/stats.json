@@ -1,7 +1,7 @@
 {
  "projects": {
   "BopoMola": {
-   "downloads": 5707,
+   "downloads": 5742,
    "latest": "v1.3.2",
    "stars": 370
   },
@@ -16,7 +16,7 @@
    "stars": 89
   },
   "Syrtis": {
-   "downloads": 13356,
+   "downloads": 13376,
    "latest": "v3.1.2",
    "stars": 551
   },
@@ -71,7 +71,7 @@
    "stars": 4
   },
   "remora-cc": {
-   "downloads": 118,
+   "downloads": 119,
    "latest": "v0.1.23",
    "stars": 28
   },
