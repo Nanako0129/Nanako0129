@@ -92,9 +92,9 @@ last 7 days · 25.0B tokens · 84,717 messages
 
 <!-- NOW:START -->
 ```console
+2026-12-31  BopoMola            fix(macos): keep the expand mark out of the accessibility 
+2026-12-31  BopoMola            feat(macos): announce the selected candidate to VoiceOver
 2026-12-31  BopoMola            fix(macos): do not read the left context when the marked r
-2026-12-31  BopoMola            fix(macos): catch Objective-C exceptions from IMK client c
-2026-12-31  BopoMola            test(linux): replace fixed 20s deadline with progress time
 2026-12-31  syrtis              docs(quota-pace): name the record groups in every retentio
 2026-12-31  syrtis              docs(quota-pace): describe the closing rule as it is now
 ```
