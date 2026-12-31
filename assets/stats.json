@@ -1,9 +1,9 @@
 {
  "projects": {
   "BopoMola": {
-   "downloads": 6243,
+   "downloads": 6283,
    "latest": "v1.4.0",
-   "stars": 375
+   "stars": 376
   },
   "NyanCogs": {
    "downloads": 0,
@@ -16,7 +16,7 @@
    "stars": 89
   },
   "Syrtis": {
-   "downloads": 13637,
+   "downloads": 13657,
    "latest": "v3.2.0",
    "stars": 552
   },
@@ -51,7 +51,7 @@
    "stars": 17
   },
   "nacre": {
-   "downloads": 37,
+   "downloads": 39,
    "latest": "v0.2.1",
    "stars": 5
   },
@@ -71,14 +71,14 @@
    "stars": 4
   },
   "remora-cc": {
-   "downloads": 121,
+   "downloads": 122,
    "latest": "v0.1.23",
    "stars": 27
   },
   "sepia": {
    "downloads": 0,
    "latest": "v0.14.0",
-   "stars": 4262
+   "stars": 4268
   },
   "stingray": {
    "downloads": 0,
@@ -97,6 +97,6 @@
   }
  },
  "repos": 43,
- "stars": 6759,
+ "stars": 6766,
  "updated": "2026-12-31"
 }
