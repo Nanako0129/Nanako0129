@@ -75,14 +75,14 @@ enough to open a new repo.
 
 <!-- USAGE:START -->
 ```console
-last 7 days · 25.0B tokens · 84,717 messages
+last 7 days · 17.9B tokens · 61,936 messages
 
-  claude-opus-5-6     ███████████████░░░░░░░  66.5%    16657M
-  gemini-4-neon       ██████░░░░░░░░░░░░░░░░  27.6%     6900M
-  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   2.4%      594M
-  gemini-4-carbon-ul  ░░░░░░░░░░░░░░░░░░░░░░   2.2%      550M
-  gemini-4-carbon     ░░░░░░░░░░░░░░░░░░░░░░   0.4%       92M
-  gemini-4-hydrogen   ░░░░░░░░░░░░░░░░░░░░░░   0.3%       65M
+  claude-opus-5-6     █████████████░░░░░░░░░  58.5%    10501M
+  gemini-4-neon       ████████░░░░░░░░░░░░░░  35.8%     6414M
+  gemini-4-helium     █░░░░░░░░░░░░░░░░░░░░░   2.7%      484M
+  gemini-4-carbon-ul  ░░░░░░░░░░░░░░░░░░░░░░   1.7%      307M
+  gemini-4-carbon     ░░░░░░░░░░░░░░░░░░░░░░   0.5%       92M
+  gemini-4-hydrogen-  ░░░░░░░░░░░░░░░░░░░░░░   0.3%       60M
 ```
 <!-- USAGE:END -->
 
