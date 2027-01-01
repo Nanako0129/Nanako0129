@@ -1,14 +1,14 @@
 {
  "projects": {
   "BopoMola": {
-   "downloads": 6430,
+   "downloads": 6488,
    "latest": "v1.4.0",
-   "stars": 380
+   "stars": 381
   },
   "NyanCogs": {
    "downloads": 0,
    "latest": "—",
-   "stars": 7
+   "stars": 8
   },
   "SocksBypass": {
    "downloads": 195,
@@ -16,7 +16,7 @@
    "stars": 89
   },
   "Syrtis": {
-   "downloads": 13759,
+   "downloads": 13784,
    "latest": "v3.2.2",
    "stars": 552
   },
@@ -78,12 +78,12 @@
   "sepia": {
    "downloads": 0,
    "latest": "v0.14.0",
-   "stars": 4281
+   "stars": 4282
   },
   "stingray": {
    "downloads": 0,
    "latest": "v0.5.1",
-   "stars": 13
+   "stars": 14
   },
   "syrtis-film": {
    "downloads": 0,
@@ -97,6 +97,6 @@
   }
  },
  "repos": 43,
- "stars": 6783,
- "updated": "2027-01-01"
+ "stars": 6787,
+ "updated": "2027-01-02"
 }
